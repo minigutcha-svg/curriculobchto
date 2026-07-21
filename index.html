@@ -1,0 +1,3277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C.E Huellas de la Esperanza - Currículo</title>
+    <style>
+        /* ===== RESET ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+            background: #eef3f7;
+            color: #1a2a3a;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            padding: 40px 35px;
+            box-shadow: 0 20px 60px rgba(0, 20, 30, 0.10);
+        }
+
+        /* ===== ENCABEZADO ===== */
+        .header {
+            text-align: center;
+            border-bottom: 4px solid #2e86c1;
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .header .logo {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #2e86c1;
+            letter-spacing: 2px;
+        }
+
+        .header .subtitulo {
+            font-size: 1.3rem;
+            font-weight: 300;
+            color: #1a4b66;
+        }
+
+        .header .badge {
+            display: inline-block;
+            background: #2e86c1;
+            color: white;
+            padding: 4px 20px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-top: 8px;
+        }
+
+        /* ===== NAVEGACIÓN POR TABS ===== */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 25px 0 20px;
+        }
+
+        .tab-btn {
+            background: #e8f0f8;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.75rem;
+            color: #1a3b4f;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .tab-btn:hover {
+            background: #2e86c1;
+            color: white;
+            transform: scale(1.05);
+        }
+
+        .tab-btn.activo {
+            background: #2e86c1;
+            color: white;
+        }
+
+        .tab-btn.inicio {
+            border-left: 4px solid #2e86c1;
+        }
+        .tab-btn.pj {
+            border-left: 4px solid #f39c12;
+        }
+        .tab-btn.jardin {
+            border-left: 4px solid #27ae60;
+        }
+        .tab-btn.trans {
+            border-left: 4px solid #8e44ad;
+        }
+        .tab-btn.g1 {
+            border-left: 4px solid #ffb347;
+        }
+        .tab-btn.g2 {
+            border-left: 4px solid #2e86c1;
+        }
+        .tab-btn.g3 {
+            border-left: 4px solid #1abc9c;
+        }
+        .tab-btn.g4 {
+            border-left: 4px solid #e67e22;
+        }
+        .tab-btn.g5 {
+            border-left: 4px solid #2c3e50;
+        }
+        .tab-btn.prog {
+            border-left: 4px solid #c0392b;
+        }
+        .tab-btn.bach {
+            border-left: 4px solid #8e44ad;
+        }
+
+        .tab-btn.inicio.activo {
+            background: #2e86c1;
+            color: white;
+        }
+        .tab-btn.pj.activo {
+            background: #f39c12;
+            color: #1e2b3c;
+        }
+        .tab-btn.jardin.activo {
+            background: #27ae60;
+            color: white;
+        }
+        .tab-btn.trans.activo {
+            background: #8e44ad;
+            color: white;
+        }
+        .tab-btn.g1.activo {
+            background: #ffb347;
+            color: #1e2b3c;
+        }
+        .tab-btn.g2.activo {
+            background: #2e86c1;
+            color: white;
+        }
+        .tab-btn.g3.activo {
+            background: #1abc9c;
+            color: white;
+        }
+        .tab-btn.g4.activo {
+            background: #e67e22;
+            color: white;
+        }
+        .tab-btn.g5.activo {
+            background: #2c3e50;
+            color: white;
+        }
+        .tab-btn.prog.activo {
+            background: #c0392b;
+            color: white;
+        }
+        .tab-btn.bach.activo {
+            background: #8e44ad;
+            color: white;
+        }
+
+        /* ===== CONTENIDO DE TABS ===== */
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.activo {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== PÁGINA INICIAL ===== */
+        .explicacion {
+            background: #e6f0f9;
+            padding: 28px 32px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            border-left: 6px solid #2e86c1;
+        }
+
+        .explicacion h2 {
+            color: #0b4b66;
+            font-size: 1.5rem;
+            margin-bottom: 12px;
+        }
+
+        .explicacion p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #1a3b4f;
+        }
+
+        .explicacion .destacado {
+            font-weight: 700;
+            color: #0b4b66;
+        }
+
+        .explicacion ul {
+            margin-top: 12px;
+            padding-left: 20px;
+        }
+
+        .explicacion ul li {
+            margin-bottom: 6px;
+            font-size: 1rem;
+        }
+
+        .perfil-salida {
+            background: linear-gradient(135deg, #0b2a3b, #1a4b66);
+            color: white;
+            padding: 28px 32px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .perfil-salida h2 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+        }
+
+        .perfil-salida h2 span {
+            color: #ffb347;
+        }
+
+        .perfil-salida p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .perfil-salida .destacado {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 2px 16px;
+            border-radius: 30px;
+            font-weight: 700;
+            color: #ffb347;
+        }
+
+        .adn-intro {
+            text-align: center;
+            padding: 20px 30px;
+            background: #e6f0f9;
+            border-radius: 20px;
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+            color: #1a3b4f;
+        }
+
+        .adn-intro strong {
+            color: #0b4b66;
+        }
+
+        .adn-intro .sigla {
+            background: #2e86c1;
+            color: white;
+            padding: 2px 16px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 0.9rem;
+        }
+
+        .adn-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 28px;
+            margin-top: 20px;
+        }
+
+        .adn-card {
+            background: #f8fafc;
+            border-radius: 24px;
+            padding: 28px 24px 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            border-top: 8px solid #ccc;
+            transition: transform 0.3s;
+            text-align: center;
+        }
+
+        .adn-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .adn-card .icono {
+            font-size: 3rem;
+            margin-bottom: 8px;
+        }
+
+        .adn-card h3 {
+            font-size: 1.6rem;
+            color: #0b2a3b;
+            margin-bottom: 4px;
+        }
+
+        .adn-card .lema {
+            font-size: 1rem;
+            font-style: italic;
+            color: #2c5a73;
+            margin-bottom: 12px;
+        }
+
+        .adn-card .descripcion {
+            font-size: 0.95rem;
+            color: #1e2b3c;
+            text-align: left;
+            line-height: 1.7;
+        }
+
+        .adn-card .grados {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 14px;
+        }
+
+        .adn-card .grados span {
+            background: #e8f0f8;
+            padding: 2px 16px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            color: #1a3b4f;
+        }
+
+        .adn-card.adn1 {
+            border-top-color: #ffb347;
+        }
+        .adn-card.adn1 .grados span {
+            background: #ffb347;
+            color: #1e2b3c;
+        }
+
+        .adn-card.adn2 {
+            border-top-color: #2e86c1;
+        }
+        .adn-card.adn2 .grados span {
+            background: #2e86c1;
+            color: white;
+        }
+
+        .adn-card.adn3 {
+            border-top-color: #1abc9c;
+        }
+        .adn-card.adn3 .grados span {
+            background: #1abc9c;
+            color: white;
+        }
+
+        .adn-card.adn4 {
+            border-top-color: #e67e22;
+        }
+        .adn-card.adn4 .grados span {
+            background: #e67e22;
+            color: white;
+        }
+
+        .adn-card.adn5 {
+            border-top-color: #2c3e50;
+        }
+        .adn-card.adn5 .grados span {
+            background: #2c3e50;
+            color: white;
+        }
+
+        /* ===== TARJETA DE GRADO ===== */
+        .grado-header {
+            text-align: center;
+            border-bottom: 4px solid #ccc;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .grado-header .grado-tag {
+            display: inline-block;
+            padding: 6px 28px;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: white;
+        }
+
+        .grado-header h2 {
+            font-size: 2.5rem;
+            margin: 10px 0 4px;
+            color: #0b2a3b;
+        }
+
+        .grado-header .lema {
+            font-size: 1.2rem;
+            font-weight: 300;
+            font-style: italic;
+            color: #2c5a73;
+        }
+
+        .grado-header .meta {
+            background: #e6f0f9;
+            padding: 16px 22px;
+            border-radius: 20px;
+            margin-top: 16px;
+            font-size: 1rem;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+            border-left: 6px solid #ccc;
+            text-align: left;
+        }
+
+        .grado-header .meta strong {
+            color: #0b4b66;
+        }
+
+        .aporte {
+            padding: 16px 24px;
+            border-radius: 16px;
+            text-align: center;
+            margin-bottom: 28px;
+            font-size: 1.05rem;
+            color: white;
+        }
+
+        .aporte span {
+            background: rgba(255, 255, 255, 0.25);
+            padding: 2px 16px;
+            border-radius: 40px;
+            font-weight: 700;
+        }
+
+        /* ===== MATERIAS GRID ===== */
+        .materias-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 22px;
+            margin-top: 20px;
+        }
+
+        .materia-card {
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 20px 18px 24px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            border-top: 8px solid #ccc;
+            transition: transform 0.2s;
+        }
+
+        .materia-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .materia-card h3 {
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+        }
+
+        .materia-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .materia-card ul li {
+            padding: 5px 0 5px 26px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%232e86c1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 16px;
+            font-size: 0.9rem;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+        }
+
+        .materia-card ul li:last-child {
+            border-bottom: none;
+        }
+
+        .materia-card ul li .num {
+            display: inline-block;
+            background: #e8f0f8;
+            color: #1a3b4f;
+            font-weight: 700;
+            font-size: 0.7rem;
+            padding: 0 8px;
+            border-radius: 30px;
+            margin-right: 6px;
+        }
+
+        .materia-card.mate {
+            border-top-color: #f39c12;
+        }
+        .materia-card.esp {
+            border-top-color: #2e86c1;
+        }
+        .materia-card.soc {
+            border-top-color: #27ae60;
+        }
+        .materia-card.cien {
+            border-top-color: #8e44ad;
+        }
+        .materia-card.ingles {
+            border-top-color: #e67e22;
+        }
+        .materia-card.steam {
+            border-top-color: #c0392b;
+        }
+
+        .instrumento {
+            display: inline-block;
+            background: #2e86c1;
+            color: white;
+            padding: 1px 12px;
+            border-radius: 30px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        .total-evi {
+            text-align: right;
+            font-size: 0.85rem;
+            color: #4d6a7e;
+            margin-top: 8px;
+            font-weight: 600;
+        }
+
+        .total-evi span {
+            background: #2e86c1;
+            color: white;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+        }
+
+        /* ===== DESARROLLO SOCIOEMOCIONAL ===== */
+        .socioemocional {
+            margin-top: 30px;
+            padding: 24px 28px;
+            background: #fef9f0;
+            border-radius: 20px;
+            border-left: 6px solid #f1c40f;
+        }
+
+        .socioemocional h3 {
+            font-size: 1.4rem;
+            color: #0b4b66;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .socio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .socio-item {
+            background: white;
+            border-radius: 14px;
+            padding: 16px 18px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .socio-item .cat {
+            font-weight: 700;
+            color: #0b4b66;
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+        }
+
+        .socio-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .socio-item ul li {
+            padding: 4px 0 4px 22px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%23f1c40f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 14px;
+            font-size: 0.88rem;
+            color: #1e2b3c;
+        }
+
+        /* ===== PROYECTOS ===== */
+        .proyectos-section {
+            margin-top: 35px;
+            padding-top: 25px;
+            border-top: 3px dashed #2e86c1;
+        }
+
+        .proyectos-section h3 {
+            font-size: 1.5rem;
+            color: #0b4b66;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .proyectos-section .sub {
+            text-align: center;
+            color: #4d6a7e;
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+
+        .proyectos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .proyecto-card {
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 22px 22px 26px;
+            border-left: 6px solid #2e86c1;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            transition: transform 0.2s;
+        }
+
+        .proyecto-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .proyecto-card .proy-titulo {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #0b2a3b;
+            margin-bottom: 6px;
+        }
+
+        .proyecto-card .proy-prop {
+            font-size: 0.9rem;
+            color: #1a4b66;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .proyecto-card .proy-comp {
+            font-size: 0.85rem;
+            color: #2c5a73;
+            margin-bottom: 8px;
+        }
+
+        .proyecto-card .proy-comp strong {
+            color: #0b4b66;
+        }
+
+        .proyecto-card .proy-prod {
+            font-size: 0.9rem;
+            color: #1e2b3c;
+            background: #e6f0f9;
+            padding: 10px 14px;
+            border-radius: 12px;
+            margin-top: 6px;
+        }
+
+        .proyecto-card .proy-prod strong {
+            color: #0b4b66;
+        }
+
+        .proyecto-card .proy-valor {
+            font-size: 0.85rem;
+            color: #4d6a7e;
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        .proyecto-card.pj {
+            border-left-color: #f39c12;
+        }
+        .proyecto-card.jardin {
+            border-left-color: #27ae60;
+        }
+        .proyecto-card.trans {
+            border-left-color: #8e44ad;
+        }
+        .proyecto-card.g1 {
+            border-left-color: #ffb347;
+        }
+        .proyecto-card.g2 {
+            border-left-color: #2e86c1;
+        }
+        .proyecto-card.g3 {
+            border-left-color: #1abc9c;
+        }
+        .proyecto-card.g4 {
+            border-left-color: #e67e22;
+        }
+        .proyecto-card.g5 {
+            border-left-color: #2c3e50;
+        }
+
+        /* ===== PROGRESIÓN MATEMÁTICAS ===== */
+        .prog-math {
+            margin-top: 30px;
+            padding: 24px 28px;
+            background: #eef7fa;
+            border-radius: 20px;
+            border-left: 6px solid #f39c12;
+        }
+
+        .prog-math h3 {
+            font-size: 1.4rem;
+            color: #0b4b66;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .prog-math .prog-math-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+        }
+
+        .prog-math-item {
+            background: white;
+            border-radius: 14px;
+            padding: 16px 18px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .prog-math-item .grado-math {
+            font-weight: 700;
+            color: #0b4b66;
+            font-size: 1rem;
+            margin-bottom: 4px;
+        }
+
+        .prog-math-item .adn-math {
+            font-size: 0.8rem;
+            color: #2c5a73;
+            font-style: italic;
+            margin-bottom: 6px;
+        }
+
+        .prog-math-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .prog-math-item ul li {
+            padding: 3px 0 3px 22px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%23f39c12" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 14px;
+            font-size: 0.85rem;
+            color: #1e2b3c;
+        }
+
+        /* ===== BACHILLERATO ===== */
+        .bach-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .bach-card {
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 24px 24px 28px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            border-top: 8px solid #8e44ad;
+        }
+
+        .bach-card .bach-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 12px;
+        }
+
+        .bach-card .bach-grado {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #0b2a3b;
+        }
+
+        .bach-card .bach-adn {
+            background: #8e44ad;
+            color: white;
+            padding: 4px 20px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 700;
+        }
+
+        .bach-card .bach-lema {
+            font-size: 1.1rem;
+            font-style: italic;
+            color: #2c5a73;
+            margin-bottom: 12px;
+        }
+
+        .bach-card .bach-meta {
+            background: #e6f0f9;
+            padding: 14px 18px;
+            border-radius: 14px;
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+            border-left: 4px solid #8e44ad;
+        }
+
+        .bach-card .bach-meta strong {
+            color: #0b4b66;
+        }
+
+        .bach-materias {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+        }
+
+        .bach-materia {
+            background: white;
+            border-radius: 14px;
+            padding: 14px 16px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+            border-left: 4px solid #2e86c1;
+        }
+
+        .bach-materia .bm-titulo {
+            font-weight: 700;
+            color: #0b4b66;
+            font-size: 1rem;
+            margin-bottom: 6px;
+        }
+
+        .bach-materia ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .bach-materia ul li {
+            padding: 3px 0 3px 20px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="%238e44ad" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 12px;
+            font-size: 0.85rem;
+            color: #1e2b3c;
+        }
+
+        .bach-materia .instrumento-tag {
+            display: inline-block;
+            background: #8e44ad;
+            color: white;
+            padding: 1px 12px;
+            border-radius: 30px;
+            font-size: 0.65rem;
+            font-weight: 700;
+            margin-top: 6px;
+        }
+
+        /* ===== PROGRESIÓN LECTURA ===== */
+        .prog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .prog-card {
+            background: #f8fafc;
+            border-radius: 20px;
+            padding: 18px 20px 22px;
+            border-left: 6px solid #c0392b;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+        }
+
+        .prog-card .nombre {
+            font-size: 1.3rem;
+            font-weight: 700;
+        }
+
+        .prog-card .adn {
+            background: #c0392b;
+            color: white;
+            display: inline-block;
+            padding: 0 14px;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin: 2px 0 8px;
+        }
+
+        .prog-card .foco {
+            font-size: 0.9rem;
+            margin: 3px 0;
+        }
+
+        .prog-card .foco strong {
+            color: #1a4b66;
+        }
+
+        .prog-card .dominio {
+            background: #dce8f0;
+            display: inline-block;
+            padding: 2px 14px;
+            border-radius: 30px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            margin: 6px 0 10px;
+        }
+
+        .prog-card ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .prog-card ul li {
+            padding: 4px 0 4px 24px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="%23c0392b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 14px;
+            font-size: 0.85rem;
+        }
+
+        .prog-card.pj {
+            border-left-color: #f39c12;
+        }
+        .prog-card.jardin {
+            border-left-color: #27ae60;
+        }
+        .prog-card.trans {
+            border-left-color: #8e44ad;
+        }
+        .prog-card.p1 {
+            border-left-color: #ffb347;
+        }
+        .prog-card.p2 {
+            border-left-color: #2e86c1;
+        }
+        .prog-card.p3 {
+            border-left-color: #1abc9c;
+        }
+        .prog-card.p4 {
+            border-left-color: #e67e22;
+        }
+        .prog-card.p5 {
+            border-left-color: #2c3e50;
+        }
+
+        /* ===== TABLA RESUMEN ===== */
+        .tabla-resumen {
+            margin-top: 35px;
+            overflow-x: auto;
+        }
+
+        .tabla-resumen h3 {
+            font-size: 1.4rem;
+            margin-bottom: 14px;
+            color: #0b2a3b;
+        }
+
+        .tabla-resumen table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+            min-width: 500px;
+        }
+
+        .tabla-resumen th {
+            background: #1a3b4f;
+            color: white;
+            padding: 10px 12px;
+            text-align: left;
+        }
+
+        .tabla-resumen td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #e2ecf3;
+        }
+
+        .tabla-resumen tr:hover td {
+            background: #f2f8fe;
+        }
+
+        .tabla-resumen .num-evi {
+            background: #ffb347;
+            font-weight: 700;
+            padding: 2px 12px;
+            border-radius: 30px;
+            display: inline-block;
+            font-size: 0.8rem;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 700px) {
+            .container {
+                padding: 18px 14px;
+            }
+
+            .header .logo {
+                font-size: 1.8rem;
+            }
+
+            .header .subtitulo {
+                font-size: 1rem;
+            }
+
+            .grado-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .materias-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .prog-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .adn-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .proyectos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .socio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .prog-math-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bach-materias {
+                grid-template-columns: 1fr;
+            }
+
+            .tab-btn {
+                font-size: 0.65rem;
+                padding: 5px 10px;
+            }
+
+            .tabs {
+                gap: 4px;
+            }
+
+            .grado-header .meta {
+                font-size: 0.9rem;
+                padding: 12px 16px;
+            }
+
+            .explicacion {
+                padding: 18px 16px;
+            }
+
+            .explicacion p {
+                font-size: 0.95rem;
+            }
+
+            .perfil-salida {
+                padding: 18px 16px;
+            }
+
+            .perfil-salida p {
+                font-size: 0.95rem;
+            }
+
+            .bach-card .bach-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px;
+            }
+        }
+
+        /* ===== PIE ===== */
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 0.95rem;
+            color: #2e86c1;
+            border-top: 2px solid #e2ecf3;
+            padding-top: 25px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===== ENCABEZADO ===== -->
+        <div class="header">
+            <div class="logo">🏫 C.E Huellas de la Esperanza</div>
+            <div class="subtitulo">📚 Currículo Completo · Pre-Jardín a 5°</div>
+            <span class="badge">📖 Pre-Jardín a 11°</span>
+
+            <!-- ===== TABS ===== -->
+            <div class="tabs">
+                <button class="tab-btn inicio activo" data-tab="inicio">🏠 Inicio · ADN</button>
+                <button class="tab-btn pj" data-tab="prejardin">🧸 Pre-Jardín</button>
+                <button class="tab-btn jardin" data-tab="jardin">🌱 Jardín</button>
+                <button class="tab-btn trans" data-tab="transicion">🦋 Transición</button>
+                <button class="tab-btn g1" data-tab="grado1">📖 1°</button>
+                <button class="tab-btn g2" data-tab="grado2">🔄 2°</button>
+                <button class="tab-btn g3" data-tab="grado3">🧠 3°</button>
+                <button class="tab-btn g4" data-tab="grado4">🔍 4°</button>
+                <button class="tab-btn g5" data-tab="grado5">🚀 5°</button>
+                <button class="tab-btn prog" data-tab="progresion">📈 Progresión</button>
+                <button class="tab-btn bach" data-tab="bachillerato">🎓 Bachillerato</button>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== TAB INICIO ===== -->
+        <!-- ============================================================ -->
+        <div id="inicio" class="tab-content activo">
+
+            <!-- ===== EXPLICACIÓN DEL PROPÓSITO ===== -->
+            <div class="explicacion">
+                <h2>📖 ¿Qué encontrarás en esta página?</h2>
+                <p>
+                    Esta página ha sido diseñada para mostrar a los docentes del <strong>C.E Huellas de la Esperanza</strong>
+                    cómo debemos organizar nuestro currículo, garantizando la <span class="destacado">secuenciación de temas,
+                    habilidades y competencias</span> a lo largo de cada grado.
+                </p>
+                <p style="margin-top:12px;">
+                    <span class="destacado">🎯 Las metas</span> son el <strong>punto de llegada</strong> de cada grado:
+                    qué esperamos que nuestros estudiantes hayan logrado al finalizar el año.
+                </p>
+                <p>
+                    <span class="destacado">📋 Las evidencias</span> por área (Matemáticas, Español, Sociales, Ciencias)
+                    son los <strong>descriptores</strong> que nos demuestran que los estudiantes han alcanzado la meta
+                    y en qué nivel lo han hecho.
+                </p>
+                <p style="margin-top:12px;">
+                    <span class="destacado">💛 El desarrollo socioemocional</span> nos muestra los <strong>comportamientos
+                    y emociones</strong> que esperamos ver en los estudiantes en cada etapa.
+                </p>
+                <p style="margin-top:12px;">
+                    <span class="destacado">🧬 Los ADN</span> (<strong>A</strong>prendizajes para el
+                    <strong>D</strong>esarrollo del <strong>N</strong>iño) son los ejes transversales que guían
+                    todo el proceso formativo.
+                </p>
+                <p style="margin-top:12px;">
+                    <span class="destacado">📌 Al finalizar cada grado</span>, encontrarás <strong>dos proyectos integradores</strong>
+                    que proponemos como las <strong>grandes evaluaciones</strong> que nos permitirán verificar
+                    si los estudiantes han llegado a la meta propuesta.
+                </p>
+                <ul>
+                    <li>✅ <strong>Secuenciación clara</strong> de contenidos y habilidades</li>
+                    <li>✅ <strong>Claridad</strong> sobre lo que se espera de los estudiantes</li>
+                    <li>✅ <strong>Coherencia</strong> entre metas, evidencias, desarrollo socioemocional y perfil de salida</li>
+                </ul>
+            </div>
+
+            <!-- ===== PERFIL DE SALIDA ===== -->
+            <div class="perfil-salida">
+                <h2>🎓 Perfil de Salida del <span>Estudiante Huellas</span></h2>
+                <p>
+                    Al finalizar la Básica Primaria, el estudiante Huellas es un ser humano
+                    <strong>íntegro, curioso y autónomo</strong>, con pensamiento crítico y sensibilidad social.
+                    Sabe <strong>investigar, argumentar y proponer soluciones</strong> a los problemas de su entorno,
+                    actuando con <strong>honestidad, respeto y compromiso</strong> con el bien común.
+                    <br /><br />
+                    Disfruta aprender, se <strong>asombra con el conocimiento</strong> y está preparado para afrontar
+                    con éxito los retos de la educación secundaria y para <strong>transformar su realidad</strong>
+                    con creatividad y responsabilidad.
+                </p>
+            </div>
+
+            <!-- ===== EXPLICACIÓN DE ADN ===== -->
+            <div style="text-align:center; margin-bottom:10px;">
+                <h2 style="font-size:2rem; color:#0b2a3b;">🧬 ¿Qué son los ADN?</h2>
+                <p style="color:#4d6a7e; font-size:1.1rem; max-width:700px; margin:0 auto;">
+                    Los <strong>ADN</strong> son los <strong>Aprendizajes para el Desarrollo del Niño</strong>.
+                    Son los ejes que guían nuestro currículo y representan cada etapa del desarrollo integral del estudiante.
+                </p>
+            </div>
+
+            <div class="adn-intro">
+                <span class="sigla">🧬 ADN</span> =
+                <strong>Aprendizajes para el Desarrollo del Niño</strong>
+                <br />
+                🔑 Cada ADN define el enfoque pedagógico de un grupo de grados, asegurando una
+                progresión coherente desde la curiosidad inicial hasta la autonomía integral.
+            </div>
+
+            <div class="adn-grid">
+
+                <!-- ADN 1: El Asombro -->
+                <div class="adn-card adn1">
+                    <div class="icono">✨</div>
+                    <h3>El Asombro</h3>
+                    <div class="lema">"La curiosidad como motor del aprendizaje"</div>
+                    <div class="descripcion">
+                        <p>En esta etapa, los niños aprenden a través de la <strong>exploración y el juego</strong>.
+                        Desarrollan su curiosidad innata, descubren el mundo que les rodea y construyen
+                        las bases de la <strong>alfabetización inicial y el pensamiento numérico</strong>.</p>
+                        <p style="margin-top:8px;">🔹 Se aprende <strong>preguntando, explorando y expresando</strong>
+                        ideas con respeto.</p>
+                    </div>
+                    <div class="grados">
+                        <span>🧸 Pre-Jardín</span>
+                        <span>🌱 Jardín</span>
+                        <span>🦋 Transición</span>
+                        <span>📖 1°</span>
+                        <span>🔍 6°</span>
+                        <span>🔍 7°</span>
+                    </div>
+                </div>
+
+                <!-- ADN 2: La Transferencia -->
+                <div class="adn-card adn2">
+                    <div class="icono">🔄</div>
+                    <h3>La Transferencia</h3>
+                    <div class="lema">"Lo aprendido cobra sentido en la vida real"</div>
+                    <div class="descripcion">
+                        <p>En esta etapa, los estudiantes <strong>aplican lo que saben</strong> a situaciones cotidianas.
+                        Conectan el conocimiento con la <strong>vida real</strong>, desarrollan autonomía y
+                        trabajan en equipo para resolver problemas del aula y la familia.</p>
+                        <p style="margin-top:8px;">🔹 Aprenden que lo que saben <strong>sirve para resolver
+                        problemas reales</strong>.</p>
+                    </div>
+                    <div class="grados">
+                        <span>🔄 2°</span>
+                    </div>
+                </div>
+
+                <!-- ADN 3: La Autorregulación -->
+                <div class="adn-card adn3">
+                    <div class="icono">🧠</div>
+                    <h3>La Autorregulación</h3>
+                    <div class="lema">"El autocontrol emocional permite aprender con profundidad"</div>
+                    <div class="descripcion">
+                        <p>En esta etapa, los estudiantes aprenden a <strong>gestionar sus emociones</strong>,
+                        escuchar activamente y pensar con <strong>estructura lógica</strong>. Desarrollan
+                        el autocontrol necesario para abordar aprendizajes más complejos.</p>
+                        <p style="margin-top:8px;">🔹 Aprenden a <strong>gestionar emociones y pensar
+                        con estructura</strong>.</p>
+                    </div>
+                    <div class="grados">
+                        <span>🧠 3°</span>
+                    </div>
+                </div>
+
+                <!-- ADN 4: El Análisis Crítico -->
+                <div class="adn-card adn4">
+                    <div class="icono">🔍</div>
+                    <h3>El Análisis Crítico</h3>
+                    <div class="lema">"Los datos y la argumentación sustentan las propuestas"</div>
+                    <div class="descripcion">
+                        <p>En esta etapa, los estudiantes <strong>analizan, usan datos y defienden sus ideas</strong>
+                        con argumentos éticos. Desarrollan pensamiento crítico y la capacidad de
+                        proponer soluciones fundamentadas.</p>
+                        <p style="margin-top:8px;">🔹 Aprenden a <strong>analizar y defender ideas
+                        con argumentos éticos</strong>.</p>
+                    </div>
+                    <div class="grados">
+                        <span>🔍 4°</span>
+                        <span>🔍 8°</span>
+                    </div>
+                </div>
+
+                <!-- ADN 5: La Autonomía Integral -->
+                <div class="adn-card adn5">
+                    <div class="icono">🚀</div>
+                    <h3>La Autonomía Integral</h3>
+                    <div class="lema">"El egresado investiga, propone y actúa con integridad"</div>
+                    <div class="descripcion">
+                        <p>En esta etapa, los estudiantes <strong>investigan de manera autónoma</strong>,
+                        proponen soluciones viables y actúan con <strong>compromiso ético</strong>.
+                        Consolidan su preparación para la educación secundaria.</p>
+                        <p style="margin-top:8px;">🔹 <strong>Investigan, proponen soluciones y actúan
+                        con integridad</strong>, listos para la secundaria.</p>
+                    </div>
+                    <div class="grados">
+                        <span>🚀 5°</span>
+                        <span>🚀 9°</span>
+                        <span>🚀 10°</span>
+                        <span>🚀 11°</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Tabla resumen de ADN -->
+            <div style="margin-top:40px; overflow-x:auto;">
+                <h3 style="font-size:1.3rem; color:#0b2a3b; text-align:center;">📊 Resumen de los ADN</h3>
+                <table style="width:100%; border-collapse:collapse; font-size:0.9rem; margin-top:14px;">
+                    <thead>
+                        <tr style="background:#1a3b4f; color:white;">
+                            <th style="padding:10px 14px; text-align:left;">ADN</th>
+                            <th style="padding:10px 14px; text-align:left;">Lema</th>
+                            <th style="padding:10px 14px; text-align:left;">Grados</th>
+                            <th style="padding:10px 14px; text-align:center;">Aporte al Perfil</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr style="border-bottom:1px solid #e2ecf3;">
+                            <td style="padding:10px 14px; font-weight:700; color:#ffb347;">✨ El Asombro</td>
+                            <td style="padding:10px 14px;">La curiosidad como motor del aprendizaje</td>
+                            <td style="padding:10px 14px;">Pre-Jardín, Jardín, Transición, 1°, 6°, 7°</td>
+                            <td style="padding:10px 14px; text-align:center;">Curiosidad y base comunicativa</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #e2ecf3; background:#f8fafc;">
+                            <td style="padding:10px 14px; font-weight:700; color:#2e86c1;">🔄 La Transferencia</td>
+                            <td style="padding:10px 14px;">Lo aprendido cobra sentido en la vida real</td>
+                            <td style="padding:10px 14px;">2°</td>
+                            <td style="padding:10px 14px; text-align:center;">Autonomía y aplicación práctica</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #e2ecf3;">
+                            <td style="padding:10px 14px; font-weight:700; color:#1abc9c;">🧠 La Autorregulación</td>
+                            <td style="padding:10px 14px;">El autocontrol emocional permite aprender con profundidad</td>
+                            <td style="padding:10px 14px;">3°</td>
+                            <td style="padding:10px 14px; text-align:center;">Autocontrol, escucha y estructura lógica</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid #e2ecf3; background:#f8fafc;">
+                            <td style="padding:10px 14px; font-weight:700; color:#e67e22;">🔍 El Análisis Crítico</td>
+                            <td style="padding:10px 14px;">Los datos y la argumentación sustentan las propuestas</td>
+                            <td style="padding:10px 14px;">4°, 8°</td>
+                            <td style="padding:10px 14px; text-align:center;">Pensamiento crítico y argumentación ética</td>
+                        </tr>
+                        <tr>
+                            <td style="padding:10px 14px; font-weight:700; color:#2c3e50;">🚀 La Autonomía Integral</td>
+                            <td style="padding:10px 14px;">El egresado investiga, propone y actúa con integridad</td>
+                            <td style="padding:10px 14px;">5°, 9°, 10°, 11°</td>
+                            <td style="padding:10px 14px; text-align:center;">Investigación autónoma y compromiso ético</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== PRE-JARDÍN (contenido resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="prejardin" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#f39c12;">🧸 Pre-Jardín</span>
+                <h2>✨ El Asombro</h2>
+                <div class="lema">La curiosidad como motor del aprendizaje</div>
+                <div class="meta" style="border-left-color:#f39c12;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado Pre-Jardín, nuestros estudiantes podrán identificar y nombrar al menos 5 elementos de su entorno (sonidos, formas, cantidades, seres vivos y miembros de la familia), clasificar objetos por un atributo y participar en juegos de conteo oral y escucha de relatos breves.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#b87a2a,#8a5e1a);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Curiosidad y base comunicativa</span>
+                — Aprende a preguntar, explorar y expresar sus ideas con respeto.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li><span class="num">1</span> Reconoce la diferencia entre "uno" y "muchos"</li>
+                        <li><span class="num">2</span> Identifica y nombra figuras básicas (círculo, cuadrado, triángulo)</li>
+                        <li><span class="num">3</span> Compara objetos por tamaño (grande/pequeño, largo/corto)</li>
+                        <li><span class="num">4</span> Participa en juegos de conteo oral hasta 10</li>
+                        <li><span class="num">5</span> Reconoce patrones simples (color, forma)</li>
+                        <li><span class="num">6</span> Clasifica objetos por un atributo (color, tamaño, forma)</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li><span class="num">1</span> Discrimina sonidos del entorno (animales, objetos, instrumentos)</li>
+                        <li><span class="num">2</span> Sigue ritmos sencillos con palmas o instrumentos</li>
+                        <li><span class="num">3</span> Escucha relatos breves con atención sostenida (5-7 min)</li>
+                        <li><span class="num">4</span> Identifica personajes principales en cuentos cortos</li>
+                        <li><span class="num">5</span> Disfruta de canciones de tradición oral caribeña</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li><span class="num">1</span> Identifica y nombra a los miembros de su familia</li>
+                        <li><span class="num">2</span> Reconoce las dependencias y personas que trabajan en su colegio</li>
+                        <li><span class="num">3</span> Identifica las normas básicas de convivencia en el aula</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li><span class="num">1</span> Clasifica seres en vivos y no vivos según sus características</li>
+                        <li><span class="num">2</span> Identifica las partes del cuerpo humano (cabeza, tronco, extremidades)</li>
+                        <li><span class="num">3</span> Reconoce los estados del tiempo (soleado, lluvioso, nublado)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>15</span></div>
+
+            <!-- ===== DESARROLLO SOCIOEMOCIONAL ===== -->
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Realiza actividades básicas con supervisión (guardar materiales, ordenar su puesto)</li>
+                            <li>Comunica necesidades básicas (sed, hambre, ir al baño)</li>
+                            <li>Intenta vestirse y desvestirse con ayuda</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Expresa emociones básicas (alegría, tristeza, enojo) con palabras o gestos</li>
+                            <li>Comienza a tolerar la espera y los turnos</li>
+                            <li>Acepta transiciones entre actividades con apoyo</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Juega junto a otros niños (juego paralelo y cooperativo incipiente)</li>
+                            <li>Responde a saludos y despedidas</li>
+                            <li>Comparte materiales con la guía del docente</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en relatos breves (5-7 minutos)</li>
+                            <li>Sigue instrucciones simples de dos pasos</li>
+                            <li>Participa en actividades grupales cortas</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Usa frases cortas para expresar lo que quiere o siente</li>
+                            <li>Participa en canciones y rondas grupales</li>
+                            <li>Nombra objetos y personas de su entorno</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== PROYECTOS ===== -->
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card pj">
+                        <div class="proy-titulo">🎨 "El Museo de las Texturas"</div>
+                        <div class="proy-prop">🎯 Propósito: Desarrollar la alfabetización sensorial. Al clasificar texturas, el estudiante estructura su pensamiento lógico mediante la discriminación de atributos (suave/áspero, duro/blando), sentando las bases para el pensamiento científico.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Identificación táctil y desarrollo de vocabulario descriptivo.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Mural de Clasificación Táctil" — Una obra colectiva donde cada sección está etiquetada.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: El niño decodifica su entorno al "leer" (tocar y nombrar) las texturas.</div>
+                    </div>
+                    <div class="proyecto-card pj">
+                        <div class="proy-titulo">🧍 "Mi Cuerpo es mi Tesoro"</div>
+                        <div class="proy-prop">🎯 Propósito: Fomentar la identidad y la autonomía física. Al representar su cuerpo a tamaño real, el niño pasa de una percepción fragmentada a una visión integral.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Reconocimiento del esquema corporal y autoimagen.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Siluetas a Escala Real" — Un panel de siluetas de los niños.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Permite comparar diferencias físicas y expresar identidad personal.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== JARDÍN (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="jardin" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#27ae60;">🌱 Jardín</span>
+                <h2>✨ El Asombro</h2>
+                <div class="lema">La curiosidad como motor del aprendizaje</div>
+                <div class="meta" style="border-left-color:#27ae60;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado Jardín, nuestros estudiantes podrán contar colecciones hasta el 20 con correspondencia uno a uno, segmentar frases cortas en palabras, identificar al menos 5 figuras 2D y 3D, y relatar una experiencia personal en secuencia de tres pasos (primero–luego–al final).
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#0d6b3e,#0a4a2a);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Curiosidad y base comunicativa</span>
+                — Aprende a preguntar, explorar y expresar sus ideas con respeto.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li><span class="num">1</span> Cuenta objetos hasta el 20 con correspondencia uno a uno</li>
+                        <li><span class="num">2</span> Reconoce los números del 1 al 10</li>
+                        <li><span class="num">3</span> Clasifica objetos por dos atributos (color y forma)</li>
+                        <li><span class="num">4</span> Compara colecciones usando "más que", "menos que", "tantos como"</li>
+                        <li><span class="num">5</span> Completa patrones de tres elementos</li>
+                        <li><span class="num">6</span> Identifica figuras 3D básicas (cubo, esfera, cilindro)</li>
+                        <li><span class="num">7</span> Usa nociones espaciales básicas (delante/detrás, cerca/lejos)</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li><span class="num">1</span> Segmenta frases cortas en palabras con apoyo corporal (palmada por palabra)</li>
+                        <li><span class="num">2</span> Identifica palabras que riman en canciones y poemas</li>
+                        <li><span class="num">3</span> Sigue la direccionalidad de la lectura (izquierda a derecha, arriba a abajo)</li>
+                        <li><span class="num">4</span> Interpreta imágenes de libros álbum y describe lo que ve</li>
+                        <li><span class="num">5</span> Produce relatos orales con secuencia básica: primero–luego–al final</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li><span class="num">1</span> Describe su ubicación espacial (barrio, municipio)</li>
+                        <li><span class="num">2</span> Reconoce y respeta los símbolos patrios (bandera, himno)</li>
+                        <li><span class="num">3</span> Diferencia entre el día y la noche, y las actividades asociadas</li>
+                        <li><span class="num">4</span> Identifica oficios y profesiones de su comunidad</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li><span class="num">1</span> Identifica los cinco sentidos y su función</li>
+                        <li><span class="num">2</span> Describe y cuida su cuerpo (hábitos de higiene)</li>
+                        <li><span class="num">3</span> Identifica plantas y animales de su entorno</li>
+                        <li><span class="num">4</span> Reconoce el ciclo de vida de plantas y animales (nacer, crecer, reproducirse, morir)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>19</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Realiza tareas sencillas sin supervisión constante</li>
+                            <li>Cuida y organiza sus materiales personales</li>
+                            <li>Toma decisiones simples (qué actividad elegir, con quién jugar)</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Nombra sus emociones y las de otros</li>
+                            <li>Comienza a usar estrategias para calmarse (respirar, pedir ayuda)</li>
+                            <li>Acepta normas y límites con mayor comprensión</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Participa en juegos cooperativos con reglas simples</li>
+                            <li>Muestra interés por los sentimientos de los demás</li>
+                            <li>Pide turno y espera para hablar o participar</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en actividades de 10-12 minutos</li>
+                            <li>Sigue instrucciones de tres pasos</li>
+                            <li>Escucha a sus compañeros durante intervenciones breves</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Expresa ideas y experiencias personales con claridad</li>
+                            <li>Formula preguntas para satisfacer su curiosidad</li>
+                            <li>Participa en conversaciones grupales respetando turnos</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card jardin">
+                        <div class="proy-titulo">🚂 "El Trencito de las Vocales"</div>
+                        <div class="proy-prop">🎯 Propósito: Generar anclaje semántico. Al vincular cada vocal con un elemento vivo de la huerta, el niño crea una conexión neuronal afectiva que facilita la alfabetización inicial.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Conciencia fonológica y sensibilidad ambiental.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Libro Vivo de la Huertica" — Un álbum donde la grafía de la letra se integra con texturas orgánicas.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Valida su proceso de escritura al construir su propia herramienta de consulta.</div>
+                    </div>
+                    <div class="proyecto-card jardin">
+                        <div class="proy-titulo">🐛 "El Ciclo de mi Amiga la Oruga"</div>
+                        <div class="proy-prop">🎯 Propósito: Introducir el pensamiento sistémico y temporal. Observar un ciclo de vida desarrolla la paciencia y la comprensión de que todo tiene un principio y un desarrollo.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Secuenciación temporal y observación científica.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Bitácora de Crecimiento con Marcadores de Tiempo" — Un set de registros gráficos.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Evalúa si el niño comprende la causalidad y la irreversibilidad del crecimiento.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== TRANSICIÓN (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="transicion" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#8e44ad;">🦋 Transición</span>
+                <h2>✨ El Asombro</h2>
+                <div class="lema">La curiosidad como motor del aprendizaje</div>
+                <div class="meta" style="border-left-color:#8e44ad;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado Transición, nuestros estudiantes podrán contar hasta el 100, identificar el valor posicional de unidades y decenas, resolver sumas y restas con números hasta el 20, relatar una experiencia personal en secuencia de tres pasos, segmentar oraciones en palabras, identificar instituciones de su comunidad, y reconocer la importancia del agua y el aire para los seres vivos.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#6b3f8a,#4a2a63);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Curiosidad y base comunicativa</span>
+                — Aprende a preguntar, explorar y expresar sus ideas con respeto.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li><span class="num">1</span> Cuenta hasta el 100 de manera secuencial</li>
+                        <li><span class="num">2</span> Identifica los usos del número (código, cardinal, ordinal, medida)</li>
+                        <li><span class="num">3</span> Reconoce el valor posicional de unidades y decenas</li>
+                        <li><span class="num">4</span> Compara números de dos cifras usando >, <, =</li>
+                        <li><span class="num">5</span> Resuelve sumas y restas con números hasta el 20</li>
+                        <li><span class="num">6</span> Lee e interpreta pictogramas sin escala</li>
+                        <li><span class="num">7</span> Identifica y traza líneas rectas y curvas</li>
+                        <li><span class="num">8</span> Mide longitudes con unidades no estandarizadas (pasos, clips, etc.)</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li><span class="num">1</span> Segmenta oraciones en palabras contando con los dedos o palmadas</li>
+                        <li><span class="num">2</span> Identifica rimas y sonidos iniciales en palabras</li>
+                        <li><span class="num">3</span> Relata experiencias personales con secuencia: primero–luego–al final</li>
+                        <li><span class="num">4</span> Identifica personajes en imágenes y describe sus emociones</li>
+                        <li><span class="num">5</span> Participa en juegos de palabras (adivinanzas, trabalenguas)</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li><span class="num">1</span> Describe las características de su barrio y su vivienda</li>
+                        <li><span class="num">2</span> Reconoce las principales instituciones de su comunidad (iglesia, tienda, escuela)</li>
+                        <li><span class="num">3</span> Identifica las normas de tránsito y señales viales básicas</li>
+                        <li><span class="num">4</span> Reconoce y valora las tradiciones y costumbres de su familia</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li><span class="num">1</span> Explica la importancia del agua y el aire para los seres vivos</li>
+                        <li><span class="num">2</span> Reconoce los estados del tiempo (soleado, lluvioso, nublado) y sus efectos</li>
+                        <li><span class="num">3</span> Identifica plantas y animales de su entorno y describe sus características</li>
+                        <li><span class="num">4</span> Reconoce la importancia de cuidar el medio ambiente</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>21</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Realiza tareas con iniciativa propia</li>
+                            <li>Organiza su tiempo para completar actividades</li>
+                            <li>Se prepara para las actividades con independencia</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Reconoce y nombra emociones complejas (frustración, vergüenza, orgullo)</li>
+                            <li>Usa estrategias para manejar la frustración</li>
+                            <li>Acepta correcciones sin reacciones desproporcionadas</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Trabaja en equipo asignando roles</li>
+                            <li>Muestra empatía y ofrece ayuda a compañeros</li>
+                            <li>Resuelve conflictos con mediación verbal</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en actividades de 15-20 minutos</li>
+                            <li>Sigue instrucciones de cuatro pasos</li>
+                            <li>Escucha atentamente y formula preguntas pertinentes</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Narra experiencias con secuencia lógica (inicio, desarrollo, final)</li>
+                            <li>Expresa opiniones con respeto</li>
+                            <li>Usa vocabulario variado y preciso</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card trans">
+                        <div class="proy-titulo">📖 "El Diario del Pollito"</div>
+                        <div class="proy-prop">🎯 Propósito: Iniciar la escritura con intencionalidad. El niño comprende que el lenguaje escrito es un vehículo para contar su realidad y sus emociones.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Producción de textos narrativos cortos y comprensión de intención comunicativa.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Libro de Historias Viajeras" — Un libro cosido por ellos mismos.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Potencia su seguridad como futuros autores al crear un objeto literario propio.</div>
+                    </div>
+                    <div class="proyecto-card trans">
+                        <div class="proy-titulo">📐 "Mi Escuela en Geometría"</div>
+                        <div class="proy-prop">🎯 Propósito: Desarrollar la inteligencia espacial. Al mapear su salón, el niño aprende a traducir objetos reales a representaciones simbólicas.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Razonamiento geométrico y ubicación espacial.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Maqueta Dinámica del Salón" — Una representación tridimensional a escala.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Evalúa si el niño entiende relaciones de posición y formas básicas en 3D.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== 1° GRADO (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="grado1" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#ffb347;">📚 Grado Primero</span>
+                <h2>✨ El Asombro</h2>
+                <div class="lema">La curiosidad como motor del aprendizaje</div>
+                <div class="meta" style="border-left-color:#ffb347;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado primero, nuestros estudiantes son capaces de desarrollar la alfabetización inicial y el pensamiento numérico a través de la exploración activa del entorno natural y social, fortaleciendo su curiosidad innata y comunicando ideas, vivencias y emociones con respeto y escucha hacia los demás.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#b87a2a,#8a5e1a);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Curiosidad y base comunicativa</span>
+                — Aprende a preguntar, explorar y expresar sus ideas con respeto.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li>Cuenta hasta 100 (de 2 en 2, 5 en 5, 10 en 10)</li>
+                        <li>Identifica unidades, decenas y centenas</li>
+                        <li>Lee, escribe y compara números hasta el 99</li>
+                        <li>Opera con números de dos cifras (con y sin reagrupación)</li>
+                        <li>Aplica suma y resta a situaciones cotidianas</li>
+                        <li>Identifica figuras en el entorno y las dibuja con precisión</li>
+                        <li>Usa patrones de medida (palmo, paso, clips)</li>
+                        <li>Registra información en tablas y pictogramas</li>
+                        <li>Reconoce y continúa secuencias numéricas y geométricas</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li>Reconoce y nombra el sonido de cada letra</li>
+                        <li>Lee palabras CV (consonante-vocal) y CVC</li>
+                        <li>Descompone oralmente palabras en sonidos</li>
+                        <li>Escribe oraciones con sujeto, verbo y complemento</li>
+                        <li>Escribe un cuento con tres momentos (inicio, medio, final)</li>
+                        <li>Lee al menos 20 palabras por minuto con precisión</li>
+                        <li>Identifica emociones de personajes por gestos y acciones</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li>Identifica miembros de su familia y sus roles</li>
+                        <li>Reconoce dependencias y personal del colegio</li>
+                        <li>Describe su ubicación espacial (barrio, municipio)</li>
+                        <li>Identifica normas de convivencia en aula y casa</li>
+                        <li>Reconoce y respeta los símbolos patrios</li>
+                        <li>Diferencia día y noche, y actividades asociadas</li>
+                        <li>Identifica oficios y profesiones de su comunidad</li>
+                        <li>Describe tradiciones y costumbres familiares</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li>Clasifica seres vivos y no vivos</li>
+                        <li>Identifica partes del cuerpo y sus funciones</li>
+                        <li>Reconoce los cinco sentidos y su función</li>
+                        <li>Describe y cuida su cuerpo (hábitos de higiene)</li>
+                        <li>Identifica plantas y animales de su entorno</li>
+                        <li>Reconoce el ciclo de vida (nacer, crecer, reproducirse, morir)</li>
+                        <li>Explica la importancia del agua y el aire</li>
+                        <li>Reconoce los estados del tiempo (soleado, lluvioso, nublado)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>32</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Gestiona su tiempo para completar actividades</li>
+                            <li>Cuida sus útiles y materiales escolares</li>
+                            <li>Solicita ayuda cuando la necesita de manera asertiva</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Identifica causas de sus emociones y las expresa</li>
+                            <li>Espera su turno en conversaciones y actividades</li>
+                            <li>Acepta la frustración en tareas desafiantes</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Establece amistades y mantiene relaciones</li>
+                            <li>Colabora activamente en trabajos grupales</li>
+                            <li>Muestra respeto por las opiniones de los demás</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en clases de 20-25 minutos</li>
+                            <li>Atiende instrucciones complejas</li>
+                            <li>Escucha y comprende cuentos completos</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Expresa ideas con claridad usando oraciones completas</li>
+                            <li>Participa en conversaciones con argumentos sencillos</li>
+                            <li>Lee en voz alta con entonación adecuada</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card g1">
+                        <div class="proy-titulo">🌿 "El Tesoro del Jardín"</div>
+                        <div class="proy-prop">🎯 Propósito: Introducir el pensamiento aleatorio. Al registrar qué hay en el jardín, el niño aprende a organizar el caos de la naturaleza en tablas de datos.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Clasificación por atributos y análisis de tablas de conteo.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Mural de Clasificación con Tabla Estadística" — Un despliegue de elementos reales clasificados.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Herramienta de argumentación: "¿Qué hay más, hojas verdes o piedras?"</div>
+                    </div>
+                    <div class="proyecto-card g1">
+                        <div class="proy-titulo">📓 "Bitácora del Crecimiento"</div>
+                        <div class="proy-prop">🎯 Propósito: Integrar Ciencias y Lenguaje. El estudiante usa el método científico mientras desarrolla competencias lectoescritoras.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Producción textual descriptiva y observación de seres vivos.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Diario de Campo Ilustrado" — Un cuaderno donde se alterna el dibujo técnico con la escritura de oraciones.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Evidencia de avance en la precisión léxica.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== 2° GRADO (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="grado2" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#2e86c1;">📚 Grado Segundo</span>
+                <h2>🔄 La Transferencia</h2>
+                <div class="lema">Lo aprendido cobra sentido en la vida real</div>
+                <div class="meta" style="border-left-color:#2e86c1;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado segundo, nuestros estudiantes son capaces de aplicar habilidades de pensamiento lógico, lectoescritura y operaciones básicas en la resolución de problemas cotidianos del aula y la familia, demostrando autonomía en la ejecución de tareas y capacidad para trabajar en equipo en proyectos colaborativos.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#1a4b66,#0d3448);">
+                🌱 <strong>Aporte al perfil del estudiante:</strong>
+                <span>Autonomía y aplicación práctica</span>
+                — Aprende que lo que sabe sirve para resolver problemas reales y trabaja con otros.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li>Lee, escribe y compara números hasta el 9,999</li>
+                        <li>Resuelve adiciones y sustracciones con números de hasta cinco cifras</li>
+                        <li>Aplica las propiedades de la adición (conmutativa, asociativa)</li>
+                        <li>Interpreta la multiplicación como suma de sumandos iguales</li>
+                        <li>Construye y usa tablas de multiplicar básicas</li>
+                        <li>Identifica y nombra figuras planas y cuerpos geométricos</li>
+                        <li>Mide longitudes con instrumentos estándar (regla, metro)</li>
+                        <li>Calcula el perímetro de figuras simples (cuadrado, rectángulo)</li>
+                        <li>Lee e interpreta diagramas de barras verticales y horizontales</li>
+                        <li>Organiza datos en tablas de frecuencia y pictogramas con escala</li>
+                        <li>Identifica patrones y encuentra la regla en secuencias numéricas</li>
+                        <li>Resuelve problemas cotidianos con adición, sustracción y multiplicación</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li>Lee con fluidez textos de 50-70 palabras (al menos 50 palabras por minuto)</li>
+                        <li>Identifica sílabas trabadas (br, cr, gr, tr, pr, pl, etc.)</li>
+                        <li>Reconoce y usa correctamente los dígrafos (ch, ll, rr, qu, gu)</li>
+                        <li>Produce relatos extendidos de 4 momentos: situación, complicación, acciones y desenlace</li>
+                        <li>Aplica el patrón Problema–Organización–Solución (P→O→S) en contextos comunitarios</li>
+                        <li>Argumenta usando el esquema "parece... porque..." con evidencia simple</li>
+                        <li>Lee e interpreta textos instructivos sencillos (hasta 5 pasos)</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li>Describe las características de su barrio o vereda (viviendas, calles, servicios)</li>
+                        <li>Identifica las principales instituciones de su municipio</li>
+                        <li>Reconoce las autoridades locales y sus funciones</li>
+                        <li>Explica la importancia de las normas de tránsito y señales viales</li>
+                        <li>Identifica los servicios públicos de su comunidad (agua, luz, gas, aseo)</li>
+                        <li>Reconoce y valora las tradiciones culturales de su región</li>
+                        <li>Compara características del campo y la ciudad</li>
+                        <li>Explica la importancia de cuidar los recursos naturales de su entorno</li>
+                        <li>Reconoce los diferentes medios de transporte de su comunidad</li>
+                        <li>Describe la función de los servicios de emergencia</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li>Describe los elementos de un ecosistema (seres vivos y no vivos)</li>
+                        <li>Explica las relaciones de alimentación entre los seres vivos (cadena alimenticia)</li>
+                        <li>Describe la estructura de las plantas (raíz, tallo, hojas, flores, frutos)</li>
+                        <li>Explica el proceso de germinación y crecimiento de las plantas</li>
+                        <li>Identifica y describe los animales según su hábitat (terrestre, acuático, aéreo)</li>
+                        <li>Reconoce la importancia de cuidar el medio ambiente</li>
+                        <li>Describe el ciclo del agua en la naturaleza</li>
+                        <li>Identifica fuentes de energía natural (sol, agua, viento) y su importancia</li>
+                        <li>Reconoce prácticas de reciclaje y reutilización de materiales</li>
+                        <li>Identifica plantas medicinales de su entorno y sus usos</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>39</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Toma decisiones acertadas en tareas cotidianas</li>
+                            <li>Es responsable con sus pertenencias y compromisos</li>
+                            <li>Propone soluciones ante problemas simples</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Expresa emociones de manera asertiva sin alterar la convivencia</li>
+                            <li>Acepta la crítica constructiva</li>
+                            <li>Reconoce emociones en otros y responde adecuadamente</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Trabaja colaborativamente con distintos compañeros</li>
+                            <li>Muestra respeto por la diversidad y las diferencias</li>
+                            <li>Participa en solución de conflictos grupales</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en actividades de 25-30 minutos</li>
+                            <li>Sigue instrucciones detalladas</li>
+                            <li>Escucha y sintetiza información de textos leídos</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Expresa opiniones con argumentos simples</li>
+                            <li>Participa en exposiciones orales</li>
+                            <li>Usa vocabulario específico según el contexto</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card g2">
+                        <div class="proy-titulo">🏪 "La Tiendita Escolar"</div>
+                        <div class="proy-prop">🎯 Propósito: Modelación de la realidad económica. A través del dinero ficticio, el niño domina el sistema posicional y las operaciones básicas en contextos de escasez o abundancia.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Resolución de problemas aditivos en contexto real.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Catálogo de Precios y Diario de Ventas" — Un compendio de etiquetas y registros de inventario.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Obliga al estudiante a justificar sus sumas y restas ante "clientes".</div>
+                    </div>
+                    <div class="proyecto-card g2">
+                        <div class="proy-titulo">🗺️ "El Mapa de mis Emociones"</div>
+                        <div class="proy-prop">🎯 Propósito: Alfabetización emocional y socioespacial. Identificar qué lugares del colegio generan diferentes emociones ayuda a que el niño tome control de su entorno.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Expresión escrita sobre la subjetividad y ubicación espacial.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Cartografía Sensorial" — Un mapa coloreado con leyendas textuales.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Herramienta potente para la convivencia escolar.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== 3° GRADO (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="grado3" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#1abc9c;">📚 Grado Tercero</span>
+                <h2>🧠 La Autorregulación</h2>
+                <div class="lema">El autocontrol emocional permite aprender con profundidad</div>
+                <div class="meta" style="border-left-color:#1abc9c;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado tercero, nuestros estudiantes son capaces de dominar operaciones multiplicativas y la producción de textos narrativos y explicativos con estructura lógica, ejerciendo la autorregulación del comportamiento y la escucha activa en el aula, y aplicando conceptos científicos básicos para comprender situaciones reales, sentando bases para el pensamiento proporcional.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#0d4f3e,#0a382d);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Autocontrol, escucha y estructura lógica</span>
+                — Aprende a gestionar sus emociones, escuchar activamente y pensar con estructura.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li>Lee, escribe y compara números hasta el 99.999</li>
+                        <li>Resuelve multiplicaciones de dos y tres cifras con fluidez</li>
+                        <li>Resuelve divisiones simples (hasta 100 entre 2, 3, 4...9)</li>
+                        <li>Identifica si un número es múltiplo de otro</li>
+                        <li>Reconoce y representa fracciones (1/2, 1/3, 1/4, etc.) con dibujos</li>
+                        <li>Nombra y describe triángulos, cuadriláteros, pentágonos, etc.</li>
+                        <li>Mide y calcula el área de rectángulos y cuadrados usando unidades cuadradas</li>
+                        <li>Localiza coordenadas simples en el plano cartesiano</li>
+                        <li>Organiza y representa datos en tablas y gráficos de barras</li>
+                        <li>Extrae conclusiones de tablas y gráficas</li>
+                        <li>Identifica relaciones de cambio y permanencia en secuencias</li>
+                        <li>Calcula el perímetro de figuras planas</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li>Lee con fluidez textos de 80-100 palabras (al menos 80 palabras por minuto)</li>
+                        <li>Segmenta y clasifica palabras con hiatos y diptongos</li>
+                        <li>Clasifica palabras según su sílaba tónica (agudas, graves, esdrújulas)</li>
+                        <li>Identifica y aplica el patrón Origen–Hechos–Explicación (O→H→E) en mitos y leyendas</li>
+                        <li>Reconoce enseñanzas y valores culturales implícitos en textos literarios</li>
+                        <li>Lee textos narrativos con expresión vocal adecuada (ritmo, entonación, pausas)</li>
+                        <li>Produce textos explicativos donde explica un proceso o fenómeno con estructura lógica</li>
+                        <li>Escribe textos narrativos (cuentos, fábulas, leyendas) con estructura clara</li>
+                        <li>Identifica las partes de una narración (inicio, nudo, desenlace)</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li>Localiza su municipio en el mapa del departamento</li>
+                        <li>Explica la organización política y administrativa del municipio</li>
+                        <li>Reconoce los períodos históricos de su región (indígenas, colonia, independencia)</li>
+                        <li>Identifica las actividades económicas principales de su municipio</li>
+                        <li>Describe los medios de transporte y comunicación de su región</li>
+                        <li>Explica la importancia de la participación democrática (gobierno escolar)</li>
+                        <li>Reconoce y valora la diversidad cultural de su región</li>
+                        <li>Describe los principales accidentes geográficos de su departamento</li>
+                        <li>Identifica y valora las tradiciones y festividades de su municipio</li>
+                        <li>Reconoce la importancia de las normas y acuerdos para la convivencia</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li>Explica la importancia de la célula como unidad básica de los seres vivos</li>
+                        <li>Identifica los niveles de organización del cuerpo humano (célula, tejido, órgano, sistema)</li>
+                        <li>Describe la función de los sistemas del cuerpo humano (digestivo, respiratorio, circulatorio, óseo, muscular, nervioso)</li>
+                        <li>Explica la importancia de una alimentación saludable y balanceada</li>
+                        <li>Reconoce los efectos nocivos del consumo de cafeína, tabaco, drogas y licores</li>
+                        <li>Establece relaciones entre el deporte, la salud física y la salud mental</li>
+                        <li>Clasifica los alimentos según su origen (animal, vegetal, mineral)</li>
+                        <li>Identifica hábitos de vida saludable (alimentación, ejercicio, descanso, higiene)</li>
+                        <li>Describe la función de los sentidos y su relación con el sistema nervioso</li>
+                        <li>Reconoce la importancia de la actividad física para el bienestar integral</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>41</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Gestiona su aprendizaje con responsabilidad</li>
+                            <li>Organiza su espacio y materiales de trabajo</li>
+                            <li>Anticipa consecuencias de sus acciones</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Autorregula sus emociones en situaciones de estrés</li>
+                            <li>Reconoce estados de ánimo y busca ayuda si lo necesita</li>
+                            <li>Muestra perseverancia ante desafíos académicos</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Participa activamente en proyectos colaborativos</li>
+                            <li>Ofrece y recibe retroalimentación con respeto</li>
+                            <li>Muestra solidaridad y apoyo a sus pares</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en actividades de 30-35 minutos</li>
+                            <li>Toma apuntes y sigue instrucciones complejas</li>
+                            <li>Escucha y comprende explicaciones extensas</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Expresa razonamientos lógicos y coherentes</li>
+                            <li>Argumenta con evidencia simple</li>
+                            <li>Explica procesos y procedimientos con claridad</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card g3">
+                        <div class="proy-titulo">🏗️ "Diseñando el Patio Ideal"</div>
+                        <div class="proy-prop">🎯 Propósito: Pensamiento métrico avanzado. El área y el perímetro se convierten en decisiones de diseño, desarrollando pensamiento crítico.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Aplicación de área, perímetro y multiplicación.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Plano a Escala con Memoria de Cálculo" — Cada decisión sustentada por un cálculo matemático.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Evalúa si el estudiante puede aplicar fórmulas a situaciones reales.</div>
+                    </div>
+                    <div class="proyecto-card g3">
+                        <div class="proy-titulo">🎙️ "Reporteros de Historias Locales"</div>
+                        <div class="proy-prop">🎯 Propósito: Construcción de memoria histórica. Al entrevistar a un miembro de la comunidad, el estudiante valida el conocimiento oral como fuente histórica.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Estructura narrativa y comunicación oral/escrita.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Historieta sobre la memoria local" — Un cómic de 6 paneles que sintetiza la entrevista.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Exige al estudiante seleccionar lo más importante (capacidad de resumen).</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== 4° GRADO (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="grado4" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#e67e22;">📚 Grado Cuarto</span>
+                <h2>🔍 El Análisis Crítico</h2>
+                <div class="lema">Los datos y la argumentación sustentan las propuestas</div>
+                <div class="meta" style="border-left-color:#e67e22;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado cuarto, nuestros estudiantes son capaces de proponer soluciones creativas y fundamentadas a problemas del entorno escolar y comunitario, mediante el uso de fracciones y razones, el razonamiento científico (observación-hipótesis-conclusión) y el análisis crítico de textos complejos (literarios y no literarios), afianzando un sentido ético-ciudadano basado en el diálogo y la argumentación.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#8b5a2b,#6b441f);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Pensamiento crítico y argumentación ética</span>
+                — Aprende a analizar, usar datos y defender sus ideas con argumentos éticos.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li>Lee, escribe y compara números hasta la centena de millón</li>
+                        <li>Interpreta fracciones como razón, relación parte-todo, cociente y operador</li>
+                        <li>Compara y ordena fracciones con diferente denominador</li>
+                        <li>Realiza sumas y restas de fracciones con igual denominador</li>
+                        <li>Identifica y representa números decimales (décimos, centésimos)</li>
+                        <li>Compara y ordena números decimales en la recta numérica</li>
+                        <li>Calcula el área y perímetro de figuras planas</li>
+                        <li>Clasifica y describe polígonos según sus propiedades (lados, vértices, ángulos)</li>
+                        <li>Clasifica ángulos según su medida (recto, agudo, obtuso)</li>
+                        <li>Organiza datos en tablas de doble entrada y gráficos de barras agrupadas</li>
+                        <li>Calcula la moda y el rango de un conjunto de datos</li>
+                        <li>Aplica el conocimiento fraccionario a situaciones cotidianas</li>
+                        <li>Convierte unidades de medida (capacidad, volumen, peso)</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li>Descompone palabras en sus morfemas (raíz, prefijos, sufijos) para inferir significado</li>
+                        <li>Escribe instrucciones detalladas con pasos claros y jerarquizados (texto instructivo)</li>
+                        <li>Interpreta el mensaje crítico de una caricatura (imagen + texto)</li>
+                        <li>Diferencia entre textos que informan, persuaden, narran y explican</li>
+                        <li>Interpreta anuncios, afiches e infografías sencillas</li>
+                        <li>Escribe textos donde defiende una opinión con al menos dos argumentos</li>
+                        <li>Identifica la intención comunicativa de diferentes tipos de texto</li>
+                        <li>Lee textos multimodales (imagen + texto) y extrae información de ambos</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li>Localiza las principales regiones naturales de Colombia en el mapa</li>
+                        <li>Describe las características físicas y culturales de cada región</li>
+                        <li>Explica la organización política de Colombia (ramas del poder público)</li>
+                        <li>Reconoce los períodos históricos de Colombia (descubrimiento, conquista, colonia, independencia)</li>
+                        <li>Identifica los derechos y deberes de los ciudadanos colombianos</li>
+                        <li>Reconoce la importancia de la Constitución Política de Colombia</li>
+                        <li>Explica la diversidad étnica y cultural del país</li>
+                        <li>Describe las principales problemáticas ambientales de Colombia</li>
+                        <li>Identifica los símbolos patrios y su significado</li>
+                        <li>Reconoce la importancia de la participación democrática en la comunidad</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li>Identifica los estados de la materia (sólido, líquido, gaseoso) y sus cambios</li>
+                        <li>Explica qué es una mezcla y propone métodos para separarlas</li>
+                        <li>Identifica y describe propiedades de la materia (masa, volumen, densidad)</li>
+                        <li>Explica la importancia de la luz y el sonido en la vida cotidiana</li>
+                        <li>Describe el movimiento de los objetos y las fuerzas que lo producen</li>
+                        <li>Explica el ciclo del agua y su importancia para la vida</li>
+                        <li>Reconoce los movimientos de la Tierra (rotación, traslación) y sus efectos</li>
+                        <li>Identifica las fases de la Luna</li>
+                        <li>Reconoce los efectos de la contaminación en el medio ambiente</li>
+                        <li>Propone acciones para cuidar el medio ambiente en su comunidad</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>41</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Planifica y organiza su trabajo escolar</li>
+                            <li>Asume responsabilidades académicas con independencia</li>
+                            <li>Toma decisiones informadas en su aprendizaje</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Maneja el estrés y la presión académica</li>
+                            <li>Muestra resiliencia ante dificultades</li>
+                            <li>Reconoce y valida las emociones de los demás</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Lidera y colabora en proyectos grupales</li>
+                            <li>Defiende sus ideas con respeto y escucha otras posturas</li>
+                            <li>Fomenta un ambiente de respeto en el aula</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en actividades de 35-40 minutos</li>
+                            <li>Analiza información escuchada y formula preguntas críticas</li>
+                            <li>Sintetiza información de múltiples fuentes</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Expresa argumentos elaborados y coherentes</li>
+                            <li>Utiliza lenguaje técnico y preciso en exposiciones</li>
+                            <li>Escribe con claridad y estructura lógica</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card g4">
+                        <div class="proy-titulo">🕵️ "Detectives de Consumo Responsable"</div>
+                        <div class="proy-prop">🎯 Propósito: Pensamiento crítico ante la información. Ser capaz de encuestar, organizar gráficamente y concluir sobre un tema polémico es una habilidad ciudadana esencial.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Análisis de datos estadísticos e inferencia.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Infografía Argumentativa" — Un póster que propone una mejora basada en los datos.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Primer paso hacia el diseño de políticas públicas escolares.</div>
+                    </div>
+                    <div class="proyecto-card g4">
+                        <div class="proy-titulo">⚙️ "Máquinas que Ayudan"</div>
+                        <div class="proy-prop">🎯 Propósito: Comprensión de la tecnología como solución. Entender cómo las máquinas simples facilitan la vida humana.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Pensamiento científico y proporcionalidad.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Prototipo Funcional de Palanca/Polea" — Una construcción que realice un trabajo real.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Objeto físico cuya eficiencia se puede medir y mejorar.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== 5° GRADO (resumido) ===== -->
+        <!-- ============================================================ -->
+        <div id="grado5" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#2c3e50;">📚 Grado Quinto</span>
+                <h2>🚀 La Autonomía Integral</h2>
+                <div class="lema">El egresado investiga, propone y actúa con integridad</div>
+                <div class="meta" style="border-left-color:#2c3e50;">
+                    <strong>🎯 Meta de grado:</strong> Al finalizar el grado quinto, nuestros estudiantes son capaces de integrar competencias científicas (método experimental), lógicas (razonamiento proporcional y estadístico) y comunicativas (argumentación y exposición) para investigar de manera autónoma y proponer soluciones viables a problemáticas sociales del contexto, consolidando una autonomía intelectual y un compromiso ético con la verdad que garantice una transición exitosa y segura a la educación secundaria.
+                </div>
+            </div>
+
+            <div class="aporte" style="background:linear-gradient(135deg,#1a2a3a,#0d1a26);">
+                🌱 <strong>Aporte al perfil de salida:</strong>
+                <span>Investigación autónoma y compromiso ético</span>
+                — Investiga, propone soluciones y actúa con integridad, listo para la secundaria.
+            </div>
+
+            <h2 style="font-size:1.4rem; margin-bottom:4px; color:#0b2a3b;">📋 Evidencias observables</h2>
+            <p style="color:#4d6a7e; margin-bottom:16px;">Lo que los estudiantes demuestran para alcanzar la meta</p>
+
+            <div class="materias-grid">
+                <div class="materia-card mate">
+                    <h3>🔢 Matemáticas</h3>
+                    <ul>
+                        <li>Lee, escribe y compara números hasta el 999.999.999</li>
+                        <li>Realiza sumas, restas, multiplicaciones y divisiones con números decimales</li>
+                        <li>Ordena fracciones y expresiones decimales usando diferentes criterios</li>
+                        <li>Opera con fracciones homogéneas y heterogéneas (suma, resta, multiplicación, división)</li>
+                        <li>Calcula el área y perímetro de figuras compuestas</li>
+                        <li>Calcula el volumen de prismas rectangulares (V = largo × ancho × altura)</li>
+                        <li>Aplica transformaciones geométricas (rotación, reflexión, traslación) a figuras en el plano</li>
+                        <li>Resuelve problemas de proporcionalidad directa (regla de tres simple)</li>
+                        <li>Calcula e interpreta medidas de tendencia central (media, moda, mediana)</li>
+                        <li>Construye e interpreta gráficos circulares y de línea</li>
+                        <li>Calcula la probabilidad de eventos simples en situaciones cotidianas</li>
+                        <li>Integra fracciones, decimales y porcentajes en la solución de problemas</li>
+                        <li>Argumenta y justifica los procedimientos matemáticos utilizados</li>
+                    </ul>
+                </div>
+                <div class="materia-card esp">
+                    <h3>📖 Español</h3>
+                    <ul>
+                        <li>Identifica y produce oraciones simples y compuestas en sus escritos</li>
+                        <li>Emplea conectores de contraste (pero, aunque, sin embargo) para mostrar oposición de ideas</li>
+                        <li>Diferencia y usa correctamente la tilde diacrítica (tú/tu, él/el, mí/mi, etc.)</li>
+                        <li>Escribe su propia historia personal (autobiografía) con estructura narrativa coherente</li>
+                        <li>Diseña una infografía con títulos, subtítulos, imágenes y datos organizados jerárquicamente</li>
+                        <li>Lee con fluidez textos de 100-120 palabras por minuto con entonación y comprensión</li>
+                        <li>Reconoce y analiza discursos que promueven o niegan la diversidad e inclusión</li>
+                        <li>Produce textos argumentativos donde sustenta su postura con datos, razones y evidencia</li>
+                        <li>Expone y defiende oralmente su proyecto de investigación ante un auditorio</li>
+                        <li>Utiliza fuentes de información diversas para nutrir sus escritos</li>
+                    </ul>
+                </div>
+                <div class="materia-card soc">
+                    <h3>🌍 Sociales</h3>
+                    <ul>
+                        <li>Localiza a Colombia en el mapa de América y el mundo</li>
+                        <li>Describe el relieve y la hidrografía de Colombia</li>
+                        <li>Explica el proceso de independencia de Colombia y la formación de la Gran Colombia</li>
+                        <li>Reconoce los períodos históricos de Colombia en los siglos XIX y XX</li>
+                        <li>Identifica las relaciones internacionales de Colombia</li>
+                        <li>Reconoce los organismos internacionales de los que Colombia hace parte</li>
+                        <li>Explica la importancia de la democracia y la participación ciudadana</li>
+                        <li>Describe los principales conflictos sociales y ambientales de Colombia y propone soluciones</li>
+                        <li>Utiliza mapas y planos para ubicar lugares y describir recorridos</li>
+                        <li>Interpreta y produce líneas de tiempo con hechos históricos importantes</li>
+                    </ul>
+                </div>
+                <div class="materia-card cien">
+                    <h3>🔬 Ciencias</h3>
+                    <ul>
+                        <li>Explica el origen de los seres vivos y su evolución</li>
+                        <li>Clasifica los seres vivos en los reinos (animal, vegetal, hongos, protistas, móneras)</li>
+                        <li>Describe la función de relación, nutrición y reproducción en los seres vivos</li>
+                        <li>Explica la importancia de la fotosíntesis en el equilibrio del planeta</li>
+                        <li>Reconoce las adaptaciones de los seres vivos al medio ambiente (camuflaje, migración, hibernación)</li>
+                        <li>Identifica los ecosistemas colombianos y su biodiversidad</li>
+                        <li>Explica el efecto invernadero, la lluvia ácida y el debilitamiento de la capa de ozono</li>
+                        <li>Describe las propiedades de la materia y los cambios físicos y químicos</li>
+                        <li>Diseña y ejecuta una investigación aplicando el método científico (observación, hipótesis, experimentación, análisis, conclusión)</li>
+                        <li>Reconoce la importancia de la ciencia y la tecnología en la solución de problemas ambientales</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="total-evi">📊 Total de evidencias: <span>43</span></div>
+
+            <div class="socioemocional">
+                <h3>💛 Desarrollo Socioemocional</h3>
+                <div class="socio-grid">
+                    <div class="socio-item">
+                        <div class="cat">🪞 Autonomía</div>
+                        <ul>
+                            <li>Gestiona su aprendizaje de manera autónoma</li>
+                            <li>Asume responsabilidades académicas con compromiso</li>
+                            <li>Propone proyectos y metas personales de aprendizaje</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">😌 Regulación emocional</div>
+                        <ul>
+                            <li>Autorregula emociones en contextos exigentes</li>
+                            <li>Apoya emocionalmente a sus pares</li>
+                            <li>Muestra control emocional en situaciones de conflicto</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🤝 Relaciones sociales</div>
+                        <ul>
+                            <li>Lidera equipos de trabajo con empatía</li>
+                            <li>Promueve la inclusión y el respeto a la diversidad</li>
+                            <li>Resuelve conflictos desde el diálogo y la argumentación ética</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">👂 Atención y escucha</div>
+                        <ul>
+                            <li>Mantiene atención en actividades de 40-45 minutos</li>
+                            <li>Escucha activamente y valora perspectivas diferentes</li>
+                            <li>Sintetiza y evalúa información de forma crítica</li>
+                        </ul>
+                    </div>
+                    <div class="socio-item">
+                        <div class="cat">🗣️ Comunicación</div>
+                        <ul>
+                            <li>Argumenta con datos y evidencia de manera ética</li>
+                            <li>Expone con claridad, fluidez y seguridad</li>
+                            <li>Produce textos argumentativos con estructura sólida</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proyectos-section">
+                <h3>📌 Proyectos Integradores</h3>
+                <p class="sub">Grandes evaluaciones para verificar el logro de la meta</p>
+                <div class="proyectos-grid">
+                    <div class="proyecto-card g5">
+                        <div class="proy-titulo">🌿 "Cuidadores del Ecosistema"</div>
+                        <div class="proy-prop">🎯 Propósito: Gestión de proyectos complejos. El estudiante aprende a manejar variables y a lidiar con la incertidumbre del ser vivo.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Aplicación del método científico y análisis de variables.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Informe Técnico Ilustrado de Ecosistema" — Documento profesional con gráficas de tendencia y diagnóstico ambiental.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Demuestra madurez académica y rigor científico.</div>
+                    </div>
+                    <div class="proyecto-card g5">
+                        <div class="proy-titulo">🇨🇴 "Ciudadanos de mi País"</div>
+                        <div class="proy-prop">🎯 Propósito: Ejercicio activo de ciudadanía. La Constitución no se memoriza, se ejerce. El estudiante desarrolla una brújula moral y política.</div>
+                        <div class="proy-comp"><strong>Competencia:</strong> Pensamiento ético, político y argumentación.</div>
+                        <div class="proy-prod"><strong>📦 Producto:</strong> "Campaña de Incidencia sobre Derechos" — Set de piezas visuales y un manifiesto.</div>
+                        <div class="proy-valor">💡 Valor pedagógico: Acción comunicativa real que busca transformar la convivencia dentro del colegio.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== PROGRESIÓN ===== -->
+        <!-- ============================================================ -->
+        <div id="progresion" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#c0392b;">📈 Progresión</span>
+                <h2>📚 Lectura y Escritura</h2>
+                <div class="lema">Integrada con metas y evidencias · Pre-Jardín a 5°</div>
+            </div>
+
+            <!-- ===== ETAPA SENSIBILIZACIÓN ===== -->
+            <h3 style="font-size:1.3rem; margin:25px 0 12px; color:#d4a017;">🎵 1. Etapa de Sensibilización · Pre-Jardín y Jardín</h3>
+            <div class="prog-grid">
+                <div class="prog-card pj">
+                    <div class="nombre">Pre-Jardín</div>
+                    <div class="adn">El Asombro</div>
+                    <div class="foco"><strong>Estructura:</strong> Sensibilización auditiva</div>
+                    <div class="foco"><strong>Inferencia:</strong> Discriminación de sonidos</div>
+                    <div class="dominio">🎯 D2: Conciencia fonológica</div>
+                    <ul>
+                        <li>Discrimina sonidos del entorno</li>
+                        <li>Sigue ritmos sencillos con palmas</li>
+                        <li>Escucha relatos breves con atención (5-7 min)</li>
+                    </ul>
+                </div>
+                <div class="prog-card jardin">
+                    <div class="nombre">Jardín</div>
+                    <div class="adn">El Asombro</div>
+                    <div class="foco"><strong>Estructura:</strong> Conciencia Léxica</div>
+                    <div class="foco"><strong>Inferencia:</strong> Interpretación de imágenes</div>
+                    <div class="dominio">🎯 D2: Conciencia fonológica</div>
+                    <ul>
+                        <li>Segmenta frases cortas en palabras</li>
+                        <li>Identifica palabras que riman</li>
+                        <li>Sigue la direccionalidad de la lectura</li>
+                        <li>Interpreta imágenes de libros álbum</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ===== CICLO I ===== -->
+            <h3 style="font-size:1.3rem; margin:25px 0 12px; color:#1e7a5e;">🌱 2. Ciclo I · El lenguaje me conecta (Transición a 2°)</h3>
+            <div class="prog-grid">
+                <div class="prog-card trans">
+                    <div class="nombre">Transición</div>
+                    <div class="adn">El Asombro</div>
+                    <div class="foco"><strong>Estructura:</strong> Inicio–Medio–Final (Oral)</div>
+                    <div class="foco"><strong>Inferencia:</strong> Personajes en imágenes</div>
+                    <div class="dominio">🎯 D1: Narrativo oral</div>
+                    <ul>
+                        <li>Segmenta oraciones en palabras</li>
+                        <li>Identifica rimas y sonidos iniciales</li>
+                        <li>Relata experiencias: primero–luego–al final</li>
+                        <li>Identifica personajes y describe emociones</li>
+                    </ul>
+                </div>
+                <div class="prog-card p1">
+                    <div class="nombre">1°</div>
+                    <div class="adn">El Asombro</div>
+                    <div class="foco"><strong>Estructura:</strong> Inicio–Medio–Final (Escrito)</div>
+                    <div class="foco"><strong>Inferencia:</strong> Pistas visuales de emoción</div>
+                    <div class="dominio">🎯 D2: Decodificación</div>
+                    <ul>
+                        <li>Identifica todos los fonemas del español</li>
+                        <li>Une fonemas para formar palabras simples</li>
+                        <li>Produce oraciones simples (S+V+C)</li>
+                        <li>Estructura narraciones en tres partes</li>
+                        <li>Lee al menos 20 palabras por minuto</li>
+                    </ul>
+                </div>
+                <div class="prog-card p2">
+                    <div class="nombre">2°</div>
+                    <div class="adn">La Transferencia</div>
+                    <div class="foco"><strong>Estructura:</strong> 4 Momentos / P→O→S</div>
+                    <div class="foco"><strong>Inferencia:</strong> "Parece... porque..."</div>
+                    <div class="dominio">🎯 D2: Fluidez lectora</div>
+                    <ul>
+                        <li>Lee con fluidez textos de 50-70 palabras</li>
+                        <li>Identifica sílabas trabadas y dígrafos</li>
+                        <li>Produce relatos de 4 momentos</li>
+                        <li>Aplica el patrón Problema–Organización–Solución</li>
+                        <li>Argumenta usando "parece... porque..."</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ===== CICLO II ===== -->
+            <h3 style="font-size:1.3rem; margin:25px 0 12px; color:#c07a2b;">🏘️ 3. Ciclo II · Nuestra comunidad (3° a 5°)</h3>
+            <div class="prog-grid">
+                <div class="prog-card p3">
+                    <div class="nombre">3°</div>
+                    <div class="adn">La Autorregulación</div>
+                    <div class="foco"><strong>Estructura:</strong> Origen–Hechos–Explicación</div>
+                    <div class="foco"><strong>Inferencia:</strong> Valores culturales con pistas</div>
+                    <div class="dominio">🎯 D5: Literatura/Cultura</div>
+                    <ul>
+                        <li>Lee con fluidez textos de 80-100 palabras</li>
+                        <li>Segmenta palabras con hiatos y diptongos</li>
+                        <li>Clasifica palabras por sílaba tónica</li>
+                        <li>Analiza mitos y leyendas con O→H→E</li>
+                        <li>Identifica valores culturales implícitos</li>
+                        <li>Produce textos explicativos</li>
+                    </ul>
+                </div>
+                <div class="prog-card p4">
+                    <div class="nombre">4°</div>
+                    <div class="adn">El Análisis Crítico</div>
+                    <div class="foco"><strong>Estructura:</strong> Superestructura Instructiva</div>
+                    <div class="foco"><strong>Inferencia:</strong> Intención en caricaturas</div>
+                    <div class="dominio">🎯 D3: Multimodalidad</div>
+                    <ul>
+                        <li>Usa raíces, prefijos y sufijos</li>
+                        <li>Produce textos instructivos complejos</li>
+                        <li>Analiza caricaturas (imagen + texto)</li>
+                        <li>Identifica propósito comunicativo</li>
+                        <li>Escribe textos argumentativos</li>
+                    </ul>
+                </div>
+                <div class="prog-card p5">
+                    <div class="nombre">5°</div>
+                    <div class="adn">La Autonomía Integral</div>
+                    <div class="foco"><strong>Estructura:</strong> Jerarquía Visual (Infografía)</div>
+                    <div class="foco"><strong>Inferencia:</strong> Mensajes de inclusión</div>
+                    <div class="dominio">🎯 D4: Argumentación</div>
+                    <ul>
+                        <li>Diferencia oraciones simples y compuestas</li>
+                        <li>Usa conectores de contraste</li>
+                        <li>Aplica tilde diacrítica</li>
+                        <li>Produce autobiografía</li>
+                        <li>Crea infografías con jerarquía visual</li>
+                        <li>Lee con fluidez 100-120 palabras</li>
+                        <li>Identifica mensajes de inclusión</li>
+                        <li>Produce argumentos con evidencia</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- ===== PROGRESIÓN DE MATEMÁTICAS ===== -->
+            <div class="prog-math">
+                <h3>📐 Progresión de Matemáticas · Pre-Jardín a 5°</h3>
+                <div class="prog-math-grid">
+                    <div class="prog-math-item">
+                        <div class="grado-math">🧸 Pre-Jardín</div>
+                        <div class="adn-math">El Asombro · 6 evidencias</div>
+                        <ul>
+                            <li>Reconoce "uno" y "muchos"</li>
+                            <li>Identifica figuras básicas (círculo, cuadrado, triángulo)</li>
+                            <li>Compara objetos por tamaño</li>
+                            <li>Conteo oral hasta 10</li>
+                            <li>Reconoce patrones simples</li>
+                            <li>Clasifica objetos por un atributo</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">🌱 Jardín</div>
+                        <div class="adn-math">El Asombro · 7 evidencias</div>
+                        <ul>
+                            <li>Cuenta hasta 20 con correspondencia</li>
+                            <li>Reconoce números del 1 al 10</li>
+                            <li>Clasifica por dos atributos</li>
+                            <li>Compara colecciones (más que, menos que)</li>
+                            <li>Completa patrones de tres elementos</li>
+                            <li>Identifica figuras 3D (cubo, esfera, cilindro)</li>
+                            <li>Nociones espaciales básicas</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">🦋 Transición</div>
+                        <div class="adn-math">El Asombro · 8 evidencias</div>
+                        <ul>
+                            <li>Cuenta hasta 100</li>
+                            <li>Identifica usos del número</li>
+                            <li>Valor posicional (unidades y decenas)</li>
+                            <li>Compara números de dos cifras</li>
+                            <li>Sumas y restas hasta 20</li>
+                            <li>Interpreta pictogramas sin escala</li>
+                            <li>Identifica líneas rectas y curvas</li>
+                            <li>Mide con unidades no estandarizadas</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">📖 1°</div>
+                        <div class="adn-math">El Asombro · 9 evidencias</div>
+                        <ul>
+                            <li>Cuenta hasta 100 (2 en 2, 5 en 5, 10 en 10)</li>
+                            <li>Unidades, decenas y centenas</li>
+                            <li>Lee, escribe y compara hasta 99</li>
+                            <li>Suma y resta con reagrupación</li>
+                            <li>Figuras en el entorno</li>
+                            <li>Patrones de medida (palmo, paso, clips)</li>
+                            <li>Tablas y pictogramas</li>
+                            <li>Secuencias numéricas y geométricas</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">🔄 2°</div>
+                        <div class="adn-math">La Transferencia · 12 evidencias</div>
+                        <ul>
+                            <li>Números hasta 9,999</li>
+                            <li>Adiciones y sustracciones hasta 5 cifras</li>
+                            <li>Propiedades de la adición</li>
+                            <li>Multiplicación como suma repetida</li>
+                            <li>Tablas de multiplicar básicas</li>
+                            <li>Figuras planas y cuerpos geométricos</li>
+                            <li>Medición con instrumentos estándar</li>
+                            <li>Perímetro de figuras simples</li>
+                            <li>Diagramas de barras</li>
+                            <li>Tablas de frecuencia y pictogramas</li>
+                            <li>Secuencias numéricas</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">🧠 3°</div>
+                        <div class="adn-math">La Autorregulación · 12 evidencias</div>
+                        <ul>
+                            <li>Números hasta 99,999</li>
+                            <li>Multiplicaciones de dos y tres cifras</li>
+                            <li>Divisiones simples (hasta 100)</li>
+                            <li>Identifica múltiplos</li>
+                            <li>Fracciones (1/2, 1/3, 1/4)</li>
+                            <li>Triángulos, cuadriláteros, pentágonos</li>
+                            <li>Área de rectángulos y cuadrados</li>
+                            <li>Coordenadas en plano cartesiano</li>
+                            <li>Tablas y gráficos de barras</li>
+                            <li>Conclusiones de datos</li>
+                            <li>Secuencias de cambio</li>
+                            <li>Perímetro de figuras planas</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">🔍 4°</div>
+                        <div class="adn-math">El Análisis Crítico · 13 evidencias</div>
+                        <ul>
+                            <li>Números hasta centena de millón</li>
+                            <li>Fracciones (razón, parte-todo, cociente)</li>
+                            <li>Compara fracciones con diferente denominador</li>
+                            <li>Suma y resta de fracciones homogéneas</li>
+                            <li>Decimales (décimos, centésimos)</li>
+                            <li>Área y perímetro</li>
+                            <li>Polígonos (lados, vértices, ángulos)</li>
+                            <li>Clasifica ángulos</li>
+                            <li>Tablas de doble entrada</li>
+                            <li>Moda y rango</li>
+                            <li>Conversión de unidades</li>
+                        </ul>
+                    </div>
+                    <div class="prog-math-item">
+                        <div class="grado-math">🚀 5°</div>
+                        <div class="adn-math">La Autonomía Integral · 13 evidencias</div>
+                        <ul>
+                            <li>Números hasta 999,999,999</li>
+                            <li>Operaciones con decimales</li>
+                            <li>Fracciones heterogéneas</li>
+                            <li>Área y perímetro de figuras compuestas</li>
+                            <li>Volumen de prismas rectangulares</li>
+                            <li>Transformaciones geométricas</li>
+                            <li>Proporcionalidad directa (regla de tres)</li>
+                            <li>Media, moda, mediana</li>
+                            <li>Gráficos circulares y de línea</li>
+                            <li>Probabilidad simple</li>
+                            <li>Argumentación matemática</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== TABLA RESUMEN ===== -->
+            <div class="tabla-resumen">
+                <h3>📊 Tabla Resumen de Progresión</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Grado</th>
+                            <th>ADN</th>
+                            <th>Foco de Estructura</th>
+                            <th>Foco de Inferencia</th>
+                            <th>Dominio</th>
+                            <th>Evidencias</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Pre-Jardín</td><td>El Asombro</td><td>Sensibilización auditiva</td><td>Discriminación de sonidos</td><td>D2</td><td><span class="num-evi">4</span></td></tr>
+                        <tr><td>Jardín</td><td>El Asombro</td><td>Conciencia Léxica</td><td>Interpretación de imágenes</td><td>D2</td><td><span class="num-evi">4</span></td></tr>
+                        <tr><td>Transición</td><td>El Asombro</td><td>Inicio–Medio–Final (Oral)</td><td>Personajes en imágenes</td><td>D1</td><td><span class="num-evi">5</span></td></tr>
+                        <tr><td>1°</td><td>El Asombro</td><td>Inicio–Medio–Final (Escrito)</td><td>Pistas visuales de emoción</td><td>D2</td><td><span class="num-evi">7</span></td></tr>
+                        <tr><td>2°</td><td>La Transferencia</td><td>4 Momentos / P→O→S</td><td>"Parece... porque..."</td><td>D2</td><td><span class="num-evi">7</span></td></tr>
+                        <tr><td>3°</td><td>La Autorregulación</td><td>O→H→E</td><td>Valores culturales con pistas</td><td>D5</td><td><span class="num-evi">7</span></td></tr>
+                        <tr><td>4°</td><td>El Análisis Crítico</td><td>Superestructura Instructiva</td><td>Intención en caricaturas</td><td>D3</td><td><span class="num-evi">6</span></td></tr>
+                        <tr><td>5°</td><td>La Autonomía Integral</td><td>Jerarquía Visual (Infografía)</td><td>Mensajes de inclusión</td><td>D4</td><td><span class="num-evi">8</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ============================================================ -->
+        <!-- ===== BACHILLERATO ===== -->
+        <!-- ============================================================ -->
+        <div id="bachillerato" class="tab-content">
+            <div class="grado-header">
+                <span class="grado-tag" style="background:#8e44ad;">🎓 Bachillerato</span>
+                <h2>📚 Propuesta Curricular · 6° a 11°</h2>
+                <div class="lema">Metas de salida por grado</div>
+            </div>
+
+            <div class="bach-grid">
+
+                <!-- ===== GRADO 6° ===== -->
+                <div class="bach-card">
+                    <div class="bach-header">
+                        <span class="bach-grado">📘 Grado 6° – "La Exploración"</span>
+                        <span class="bach-adn">ADN: El Asombro</span>
+                    </div>
+                    <div class="bach-lema">"La curiosidad como motor del aprendizaje"</div>
+                    <div class="bach-meta">
+                        <strong>🎯 Meta:</strong> Al finalizar el grado sexto, nuestros estudiantes podrán comprender y aplicar los fundamentos del método científico en contextos sencillos, interpretar información de diversas fuentes, utilizar operaciones básicas con números enteros y fracciones para resolver problemas cotidianos, reconocer las principales características geográficas e históricas de su entorno, demostrando habilidades iniciales de trabajo colaborativo y autorregulación.
+                    </div>
+                    <div class="bach-materias">
+                        <div class="bach-materia">
+                            <div class="bm-titulo">🔢 Matemáticas</div>
+                            <ul>
+                                <li>Opera con números enteros y fracciones</li>
+                                <li>Resuelve problemas de proporcionalidad simple</li>
+                                <li>Interpreta gráficas de barras y circulares</li>
+                                <li>Calcula perímetros y áreas de figuras planas</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#2e86c1;">
+                            <div class="bm-titulo">📖 Lengua Castellana</div>
+                            <ul>
+                                <li>Produce textos narrativos y descriptivos</li>
+                                <li>Identifica ideas principales y secundarias</li>
+                                <li>Aplica normas ortográficas básicas</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#27ae60;">
+                            <div class="bm-titulo">🔬 Ciencias Naturales</div>
+                            <ul>
+                                <li>Aplica el método científico en investigaciones guiadas</li>
+                                <li>Identifica niveles de organización de los seres vivos</li>
+                                <li>Reconoce los ecosistemas colombianos</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#8e44ad;">
+                            <div class="bm-titulo">🌍 Ciencias Sociales</div>
+                            <ul>
+                                <li>Ubica espacialmente a Colombia y sus regiones</li>
+                                <li>Identifica períodos de la historia colombiana</li>
+                                <li>Reconoce la organización política del país</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#e67e22;">
+                            <div class="bm-titulo">🇬🇧 Inglés</div>
+                            <ul>
+                                <li>Comprende vocabulario básico</li>
+                                <li>Produce oraciones simples en presente y pasado</li>
+                                <li>Participa en diálogos cortos</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#c0392b;">
+                            <div class="bm-titulo">⚙️ STEAM + PBL</div>
+                            <ul>
+                                <li>Diseña un prototipo simple para resolver un problema de su entorno</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== GRADO 7° ===== -->
+                <div class="bach-card" style="border-top-color:#2e86c1;">
+                    <div class="bach-header">
+                        <span class="bach-grado">📗 Grado 7° – "La Indagación"</span>
+                        <span class="bach-adn">ADN: El Asombro</span>
+                    </div>
+                    <div class="bach-lema">"La curiosidad como motor del aprendizaje"</div>
+                    <div class="bach-meta">
+                        <strong>🎯 Meta:</strong> Al finalizar el grado séptimo, nuestros estudiantes podrán formular preguntas de investigación, analizar datos utilizando herramientas estadísticas básicas, producir textos expositivos y argumentativos sencillos, explicar fenómenos naturales a partir de modelos científicos, analizar procesos históricos y sociales de Colombia, demostrando autonomía creciente en su aprendizaje y habilidades de trabajo en equipo.
+                    </div>
+                    <div class="bach-materias">
+                        <div class="bach-materia">
+                            <div class="bm-titulo">🔢 Matemáticas</div>
+                            <ul>
+                                <li>Opera con decimales y porcentajes</li>
+                                <li>Resuelve regla de tres directa e inversa</li>
+                                <li>Interpreta tablas de frecuencia y gráficos</li>
+                                <li>Calcula áreas y volúmenes de prismas</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#2e86c1;">
+                            <div class="bm-titulo">📖 Lengua Castellana</div>
+                            <ul>
+                                <li>Produce textos expositivos y argumentativos</li>
+                                <li>Identifica intención comunicativa</li>
+                                <li>Aplica reglas de acentuación y puntuación</li>
+                                <li>Participa en debates y mesas redondas</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#27ae60;">
+                            <div class="bm-titulo">🔬 Ciencias Naturales</div>
+                            <ul>
+                                <li>Formula preguntas y diseña experimentos</li>
+                                <li>Explica sistemas del cuerpo humano</li>
+                                <li>Identifica propiedades de la materia</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#8e44ad;">
+                            <div class="bm-titulo">🌍 Ciencias Sociales</div>
+                            <ul>
+                                <li>Analiza procesos históricos de Colombia</li>
+                                <li>Explica organización territorial del país</li>
+                                <li>Reconoce diversidad étnica y cultural</li>
+                                <li>Identifica problemáticas ambientales locales</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#e67e22;">
+                            <div class="bm-titulo">🇬🇧 Inglés</div>
+                            <ul>
+                                <li>Lee y comprende textos cortos</li>
+                                <li>Produce oraciones en tiempos variados</li>
+                                <li>Describe personas, lugares y objetos</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#c0392b;">
+                            <div class="bm-titulo">⚙️ STEAM + PBL</div>
+                            <ul>
+                                <li>Investiga un problema ambiental y diseña propuesta de solución</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Pre-categorial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== GRADO 8° ===== -->
+                <div class="bach-card" style="border-top-color:#e67e22;">
+                    <div class="bach-header">
+                        <span class="bach-grado">📕 Grado 8° – "El Análisis Crítico"</span>
+                        <span class="bach-adn">ADN: El Análisis Crítico</span>
+                    </div>
+                    <div class="bach-lema">"El pensamiento crítico como herramienta de transformación"</div>
+                    <div class="bach-meta">
+                        <strong>🎯 Meta:</strong> Al finalizar el grado octavo, nuestros estudiantes podrán analizar críticamente información proveniente de diversas fuentes, resolver problemas matemáticos que involucran ecuaciones lineales y sistemas de ecuaciones, producir textos argumentativos con estructura formal, explicar fenómenos físicos y químicos a partir de modelos teóricos, analizar problemáticas sociales y políticas de Colombia y el mundo, demostrando habilidades de pensamiento crítico y argumentación ética.
+                    </div>
+                    <div class="bach-materias">
+                        <div class="bach-materia">
+                            <div class="bm-titulo">🔢 Matemáticas</div>
+                            <ul>
+                                <li>Resuelve ecuaciones lineales y sistemas</li>
+                                <li>Comprende y grafica funciones lineales</li>
+                                <li>Aplica teorema de Pitágoras</li>
+                                <li>Calcula probabilidades simples</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#2e86c1;">
+                            <div class="bm-titulo">📖 Lengua Castellana</div>
+                            <ul>
+                                <li>Produce textos argumentativos (ensayos, reseñas)</li>
+                                <li>Identifica y analiza figuras literarias</li>
+                                <li>Interpreta textos multimodales</li>
+                                <li>Participa en foros y debates</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#27ae60;">
+                            <div class="bm-titulo">🔬 Ciencias Naturales</div>
+                            <ul>
+                                <li>Explica fenómenos físicos (fuerza, movimiento, energía)</li>
+                                <li>Explica fenómenos químicos (reacciones, tabla periódica)</li>
+                                <li>Comprende estructura celular y reproducción</li>
+                                <li>Analiza problemática ambiental</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#8e44ad;">
+                            <div class="bm-titulo">🌍 Ciencias Sociales</div>
+                            <ul>
+                                <li>Analiza relaciones internacionales y globalización</li>
+                                <li>Explica organización del Estado colombiano</li>
+                                <li>Identifica derechos humanos</li>
+                                <li>Analiza conflictos sociales contemporáneos</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#e67e22;">
+                            <div class="bm-titulo">🇬🇧 Inglés</div>
+                            <ul>
+                                <li>Lee comprensivamente textos de mediana extensión</li>
+                                <li>Produce textos escritos con estructura lógica</li>
+                                <li>Mantiene conversaciones sobre temas cotidianos</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#c0392b;">
+                            <div class="bm-titulo">⚙️ STEAM + PBL</div>
+                            <ul>
+                                <li>Diseña proyecto de investigación interdisciplinario sobre problema social</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== GRADO 9° ===== -->
+                <div class="bach-card" style="border-top-color:#2c3e50;">
+                    <div class="bach-header">
+                        <span class="bach-grado">📙 Grado 9° – "La Investigación"</span>
+                        <span class="bach-adn">ADN: La Autonomía Integral</span>
+                    </div>
+                    <div class="bach-lema">"La investigación como camino hacia el conocimiento profundo"</div>
+                    <div class="bach-meta">
+                        <strong>🎯 Meta:</strong> Al finalizar el grado noveno, nuestros estudiantes podrán diseñar y ejecutar investigaciones utilizando el método científico y herramientas estadísticas, resolver problemas matemáticos complejos que involucran funciones y razones trigonométricas, producir textos académicos con estructura formal (informes, artículos de divulgación), explicar fenómenos biológicos, físicos y químicos integrando conocimientos de múltiples disciplinas, analizar críticamente problemáticas sociales desde una perspectiva histórica y política, demostrando habilidades de investigación autónoma y compromiso ético con la verdad.
+                    </div>
+                    <div class="bach-materias">
+                        <div class="bach-materia">
+                            <div class="bm-titulo">🔢 Matemáticas</div>
+                            <ul>
+                                <li>Interpreta y grafica funciones cuadráticas y exponenciales</li>
+                                <li>Aplica razones trigonométricas (seno, coseno, tangente)</li>
+                                <li>Calcula medidas de tendencia central y probabilidad</li>
+                                <li>Resuelve problemas de variación proporcional</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#2e86c1;">
+                            <div class="bm-titulo">📖 Lengua Castellana</div>
+                            <ul>
+                                <li>Produce textos académicos (informes, reseñas)</li>
+                                <li>Interpreta textos líricos y narrativos complejos</li>
+                                <li>Analiza intención comunicativa y recursos estilísticos</li>
+                                <li>Participa en debates con argumentos sólidos</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#27ae60;">
+                            <div class="bm-titulo">🔬 Ciencias Naturales</div>
+                            <ul>
+                                <li>Diseña y ejecuta investigación con método científico completo</li>
+                                <li>Explica procesos de evolución y diversidad biológica</li>
+                                <li>Comprende principios de genética y biotecnología</li>
+                                <li>Analiza impacto de la tecnología en el medio ambiente</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#8e44ad;">
+                            <div class="bm-titulo">🌍 Ciencias Sociales</div>
+                            <ul>
+                                <li>Analiza historia política y económica de Colombia y América Latina</li>
+                                <li>Explica Constitución Política y mecanismos de participación</li>
+                                <li>Identifica problemáticas sociales y ambientales</li>
+                                <li>Analiza relaciones internacionales de Colombia</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#e67e22;">
+                            <div class="bm-titulo">🇬🇧 Inglés</div>
+                            <ul>
+                                <li>Lee comprensivamente textos diversos</li>
+                                <li>Produce textos argumentativos y expositivos</li>
+                                <li>Mantiene conversaciones fluidas sobre temas de interés</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#c0392b;">
+                            <div class="bm-titulo">⚙️ STEAM + PBL</div>
+                            <ul>
+                                <li>Desarrolla proyecto de investigación interdisciplinario completo</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial inicial</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== GRADO 10° ===== -->
+                <div class="bach-card" style="border-top-color:#1abc9c;">
+                    <div class="bach-header">
+                        <span class="bach-grado">📒 Grado 10° – "La Profundización"</span>
+                        <span class="bach-adn">ADN: La Autonomía Integral</span>
+                    </div>
+                    <div class="bach-lema">"La autonomía como base para la proyección de vida"</div>
+                    <div class="bach-meta">
+                        <strong>🎯 Meta:</strong> Al finalizar el grado décimo, nuestros estudiantes podrán profundizar en áreas del conocimiento de su interés (ciencias, humanidades o técnica), desarrollar proyectos de investigación que integren conocimientos de múltiples disciplinas, argumentar y defender posiciones éticas frente a problemáticas sociales y científicas, y demostrar habilidades para la vida, la comunicación efectiva y el liderazgo, que les permitan proyectar su futuro académico y laboral.
+                    </div>
+                    <div class="bach-materias">
+                        <div class="bach-materia">
+                            <div class="bm-titulo">🔢 Matemáticas</div>
+                            <ul>
+                                <li>Analiza comportamiento de funciones en contextos reales</li>
+                                <li>Resuelve problemas de geometría analítica y trigonometría</li>
+                                <li>Interpreta datos estadísticos y analiza correlaciones</li>
+                                <li>Aplica concepto de límite en situaciones de aproximación</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#2e86c1;">
+                            <div class="bm-titulo">📖 Lengua Castellana</div>
+                            <ul>
+                                <li>Produce textos académicos de alta calidad</li>
+                                <li>Analiza obras literarias con rigor crítico</li>
+                                <li>Interpreta discursos y argumentos complejos</li>
+                                <li>Participa en debates sobre temas de actualidad</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#27ae60;">
+                            <div class="bm-titulo">🔬 Ciencias Naturales</div>
+                            <ul>
+                                <li>Profundiza en áreas de interés (biología, química, física)</li>
+                                <li>Desarrolla proyectos de investigación con apoyo tecnológico</li>
+                                <li>Analiza problemáticas ambientales con perspectiva ética</li>
+                                <li>Comprende principios de bioética y responsabilidad científica</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#8e44ad;">
+                            <div class="bm-titulo">🌍 Ciencias Sociales</div>
+                            <ul>
+                                <li>Analiza historia contemporánea de Colombia y el mundo</li>
+                                <li>Comprende principios de economía y política</li>
+                                <li>Identifica problemáticas sociales globales</li>
+                                <li>Propone soluciones éticas y viables a problemas de su comunidad</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#e67e22;">
+                            <div class="bm-titulo">🇬🇧 Inglés</div>
+                            <ul>
+                                <li>Lee comprensivamente textos académicos y literarios</li>
+                                <li>Produce textos escritos de alta calidad</li>
+                                <li>Mantiene conversaciones fluidas sobre temas académicos</li>
+                                <li>Se prepara para certificaciones internacionales</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#c0392b;">
+                            <div class="bm-titulo">⚙️ STEAM + PBL</div>
+                            <ul>
+                                <li>Desarrolla proyecto de investigación o emprendimiento STEAM</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===== GRADO 11° ===== -->
+                <div class="bach-card" style="border-top-color:#2c3e50;">
+                    <div class="bach-header">
+                        <span class="bach-grado">📕 Grado 11° – "La Autonomía Integral"</span>
+                        <span class="bach-adn">ADN: La Autonomía Integral</span>
+                    </div>
+                    <div class="bach-lema">"El egresado investiga, propone y actúa con integridad"</div>
+                    <div class="bach-meta">
+                        <strong>🎯 Meta:</strong> Al finalizar el grado undécimo, nuestros estudiantes podrán integrar competencias científicas, lógicas y comunicativas para investigar de manera autónoma y proponer soluciones viables a problemáticas sociales del contexto, demostrando dominio en un área de profundización (ciencias, humanidades o técnica), habilidades para la vida y el liderazgo, y un compromiso ético con la verdad que garantice su éxito en la educación superior o el mundo laboral. Nuestros egresados obtendrán el título de bachiller, que los habilita para ingresar a la educación superior.
+                    </div>
+                    <div class="bach-materias">
+                        <div class="bach-materia">
+                            <div class="bm-titulo">🔢 Matemáticas</div>
+                            <ul>
+                                <li>Aplica conceptos matemáticos en solución de problemas reales</li>
+                                <li>Interpreta y analiza datos estadísticos complejos</li>
+                                <li>Comprende fundamentos del cálculo diferencial e integral</li>
+                                <li>Demuestra habilidades de modelación y optimización</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#2e86c1;">
+                            <div class="bm-titulo">📖 Lengua Castellana</div>
+                            <ul>
+                                <li>Produce textos académicos de alta calidad (tesis, ensayos)</li>
+                                <li>Analiza críticamente discursos y propuestas sociales</li>
+                                <li>Demuestra dominio de comunicación efectiva en diversos contextos</li>
+                                <li>Lidera espacios de discusión y debate</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#27ae60;">
+                            <div class="bm-titulo">🔬 Ciencias Naturales</div>
+                            <ul>
+                                <li>Desarrolla y defiende proyecto de investigación autónomo</li>
+                                <li>Comprende implicaciones éticas de la ciencia y la tecnología</li>
+                                <li>Analiza problemáticas ambientales y propone soluciones sostenibles</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#8e44ad;">
+                            <div class="bm-titulo">🌍 Ciencias Sociales</div>
+                            <ul>
+                                <li>Analiza críticamente la realidad social, política y económica</li>
+                                <li>Comprende principios de democracia y participación ciudadana</li>
+                                <li>Propone soluciones éticas a problemáticas sociales</li>
+                                <li>Demuestra compromiso con la transformación social</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#e67e22;">
+                            <div class="bm-titulo">🇬🇧 Inglés</div>
+                            <ul>
+                                <li>Lee, escribe y habla inglés con fluidez y precisión</li>
+                                <li>Comprende textos académicos y literarios en inglés</li>
+                                <li>Produce textos escritos de alta calidad en inglés</li>
+                                <li>Se prepara para certificaciones internacionales</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                        <div class="bach-materia" style="border-left-color:#c0392b;">
+                            <div class="bm-titulo">⚙️ STEAM + PBL</div>
+                            <ul>
+                                <li>Desarrolla y defiende proyecto de grado con impacto en la comunidad</li>
+                            </ul>
+                            <span class="instrumento-tag">📊 Categorial avanzado</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ===== FOOTER ===== -->
+        <div class="footer">
+            🏫 C.E. Huellas · Amamos. Aprendemos. Transformamos.
+        </div>
+
+    </div>
+
+    <!-- ===== SCRIPT PARA TABS ===== -->
+    <script>
+        const tabs = document.querySelectorAll('.tab-btn');
+        const contents = document.querySelectorAll('.tab-content');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', function() {
+                tabs.forEach(t => t.classList.remove('activo'));
+                contents.forEach(c => c.classList.remove('activo'));
+
+                this.classList.add('activo');
+                const target = this.dataset.tab;
+                document.getElementById(target).classList.add('activo');
+            });
+        });
+    </script>
+
+</body>
+</html>
